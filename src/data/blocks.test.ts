@@ -1,17 +1,18 @@
 import { describe, expect, it } from 'vitest';
 import { BLOCKS } from './blocks';
-import { ALL_CARDS } from './cards';
+import { KANA_CARDS } from './kana';
 
-describe('blocs du parcours', () => {
+describe('blocs kana et rappels', () => {
   const lessons = BLOCKS.filter((b) => b.kind === 'lecon');
-  const drills = BLOCKS.filter((b) => b.kind === 'exercice');
+  const pieges = BLOCKS.filter((b) => b.id.endsWith('-pieges'));
+  const rappels = BLOCKS.find((b) => b.id === 'rappels-connues');
 
-  it('les leçons couvrent chaque carte exactement une fois', () => {
+  it('les leçons kana couvrent chaque kana exactement une fois', () => {
     const seen = new Map<string, number>();
     for (const b of lessons) {
       for (const c of b.cards) seen.set(c.id, (seen.get(c.id) ?? 0) + 1);
     }
-    expect(seen.size).toBe(ALL_CARDS.length);
+    expect(seen.size).toBe(KANA_CARDS.length);
     expect([...seen.values()].every((n) => n === 1)).toBe(true);
   });
 
@@ -28,7 +29,8 @@ describe('blocs du parcours', () => {
   });
 
   it('les exercices de pièges regroupent les confusions du bon script', () => {
-    for (const d of drills) {
+    expect(pieges.length).toBe(2);
+    for (const d of pieges) {
       expect(d.cards.length).toBeGreaterThanOrEqual(15);
       for (const c of d.cards) {
         expect(c.kind).toBe('kana');
@@ -39,8 +41,14 @@ describe('blocs du parcours', () => {
     }
   });
 
-  it('respecte l’ordre d’introduction du deck à l’intérieur d’un bloc', () => {
-    for (const b of BLOCKS) {
+  it('le bloc Rappels contient les formules hors parcours', () => {
+    expect(rappels).toBeDefined();
+    expect(rappels!.kind).toBe('exercice');
+    expect(rappels!.cards.length).toBeGreaterThanOrEqual(3);
+  });
+
+  it('respecte l’ordre d’introduction du deck à l’intérieur d’un bloc kana', () => {
+    for (const b of lessons) {
       for (let i = 1; i < b.cards.length; i++) {
         expect(b.cards[i].order).toBeGreaterThan(b.cards[i - 1].order);
       }

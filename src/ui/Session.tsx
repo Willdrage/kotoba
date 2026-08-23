@@ -3,19 +3,24 @@ import type { AppData } from '../App';
 import { ALL_CARDS } from '../data/cards';
 import { db } from '../data/db';
 import { familyLabel, kanaLabel } from '../data/kana';
-import type { Card, Grade, ReviewEvent } from '../data/types';
+import type { Card, ExposeStep, Grade, ReviewEvent } from '../data/types';
 import { buildQcm, type Qcm } from '../engine/qcm';
 import { replayCard } from '../engine/scheduler';
 import { dateKey } from '../lib/dates';
 
-export interface PlanItem {
-  card: Card;
-  /** Jamais vue : fiche de découverte avant le QCM. */
-  intro: boolean;
-  isNew: boolean;
-}
+export type PlanItem =
+  | {
+      kind: 'card';
+      card: Card;
+      /** Jamais vue : fiche de découverte avant le QCM. */
+      intro: boolean;
+      isNew: boolean;
+      /** Étiquette de contexte (ex. « Révision de la leçon 3 »). */
+      tag?: string;
+    }
+  | { kind: 'expose'; step: ExposeStep };
 
-/** Un bloc prêt à jouer : titre + cartes dans l'ordre. */
+/** Un bloc prêt à jouer : titre + éléments dans l'ordre. */
 export interface SessionPlan {
   title: string;
   items: PlanItem[];
@@ -114,18 +119,19 @@ export function Session({
   }, []);
 
   const item = finished ? null : items[idx];
+  const cardItem = item?.kind === 'card' ? item : null;
 
   const qcm: Qcm | null = useMemo(() => {
-    if (!item) return null;
-    const seen = eventsByCard.get(item.card.id)?.length ?? 0;
-    return buildQcm(item.card, ALL_CARDS, `${item.card.id}:${seen}`);
+    if (!cardItem) return null;
+    const seen = eventsByCard.get(cardItem.card.id)?.length ?? 0;
+    return buildQcm(cardItem.card, ALL_CARDS, `${cardItem.card.id}:${seen}`);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [item?.card.id, idx]);
+  }, [cardItem?.card.id, idx]);
 
   // Point de départ du temps de réponse : à l'affichage du QCM.
   useEffect(() => {
-    if (item && !(item.intro && showIntro)) shownAt.current = Date.now();
-  }, [idx, item, showIntro]);
+    if (cardItem && !(cardItem.intro && showIntro)) shownAt.current = Date.now();
+  }, [idx, cardItem, showIntro]);
 
   // Écrit dans daySessions le delta depuis la dernière écriture : appelable
   // plusieurs fois (fin de bloc, quitter, démontage) sans double comptage.
@@ -163,18 +169,24 @@ export function Session({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  function advance() {
+    setAnswer(null);
+    setShowIntro(true);
+    setIdx((i) => i + 1);
+  }
+
   // Pas d'auto-évaluation : juste → Correct, faux → À revoir, un tap.
   async function continueAfterAnswer() {
-    if (!item || !qcm || !answer) return;
+    if (!cardItem || !qcm || !answer) return;
     // garde anti double-tap : l'écriture en base est asynchrone
     if (grading.current) return;
     grading.current = true;
     const grade: Grade = answer.correct ? 3 : 1;
-    const list = eventsByCard.get(item.card.id) ?? [];
+    const list = eventsByCard.get(cardItem.card.id) ?? [];
     const firstEver = list.length === 0;
-    const wasSuspended = !firstEver && replayCard(item.card.id, list).suspended;
+    const wasSuspended = !firstEver && replayCard(cardItem.card.id, list).suspended;
     const event: ReviewEvent = {
-      cardId: item.card.id,
+      cardId: cardItem.card.id,
       timestamp: Date.now(),
       grade,
       responseTimeMs: Math.max(0, answer.at - shownAt.current),
@@ -186,37 +198,35 @@ export function Session({
       // l'écriture a échoué : ne pas compter la réponse deux fois, continuer
     }
     list.push(event);
-    eventsByCard.set(item.card.id, list);
+    eventsByCard.set(cardItem.card.id, list);
 
     stats.current.answered++;
     if (answer.correct) stats.current.correct++;
     if (firstEver) stats.current.newSeen++;
 
     // Rejoue la carte : leech NOUVELLE à signaler ? bientôt due → réinsertion ?
-    const sched = replayCard(item.card.id, list);
+    const sched = replayCard(cardItem.card.id, list);
     setLeechNotice(null);
-    const shortName = cardShortName(item.card);
+    const shortName = cardShortName(cardItem.card);
     if (sched.suspended && !wasSuspended && !stats.current.leeches.includes(shortName)) {
       stats.current.leeches.push(shortName);
       setLeechNotice(shortName);
     } else if (
       !sched.suspended &&
       sched.due <= Date.now() + LOOKAHEAD_MS &&
-      (requeues.current.get(item.card.id) ?? 0) < MAX_REQUEUES
+      (requeues.current.get(cardItem.card.id) ?? 0) < MAX_REQUEUES
     ) {
-      requeues.current.set(item.card.id, (requeues.current.get(item.card.id) ?? 0) + 1);
+      requeues.current.set(cardItem.card.id, (requeues.current.get(cardItem.card.id) ?? 0) + 1);
       const offset = sched.due <= Date.now() + SOON_MS ? 3 : 8;
       setItems((prev) => {
         const next = [...prev];
         const at = Math.min(idx + 1 + offset, next.length);
-        next.splice(at, 0, { card: item.card, intro: false, isNew: false });
+        next.splice(at, 0, { kind: 'card', card: cardItem.card, intro: false, isNew: false });
         return next;
       });
     }
 
-    setAnswer(null);
-    setShowIntro(true);
-    setIdx((i) => i + 1);
+    advance();
     grading.current = false;
   }
 
@@ -227,7 +237,9 @@ export function Session({
     const s = stats.current;
     void persistDaySession()
       .catch(() => {})
-      .finally(() => onEnd({ title: plan.title, ...s, seconds: elapsedRef.current, leeches: [...s.leeches] }));
+      .finally(() =>
+        onEnd({ title: plan.title, ...s, seconds: elapsedRef.current, leeches: [...s.leeches] }),
+      );
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [finished]);
 
@@ -238,37 +250,103 @@ export function Session({
     }
   }
 
-  if (!item || !qcm) return null;
+  if (!item) return null;
 
   const progress = Math.min(idx / items.length, 1);
-  const card = item.card;
+
+  const header = (
+    <header className="session-header">
+      <button className="icon-btn" onClick={quit} aria-label="Quitter le bloc">
+        ✕
+      </button>
+      <div
+        className="progress"
+        role="progressbar"
+        aria-valuemin={0}
+        aria-valuemax={items.length}
+        aria-valuenow={idx}
+        aria-label={`Progression du bloc ${plan.title}`}
+      >
+        <div className="progress-fill" style={{ width: `${progress * 100}%` }} />
+      </div>
+      <button className="icon-btn" onClick={() => setPaused(true)} aria-label="Mettre en pause">
+        ⏸
+      </button>
+    </header>
+  );
+
+  const pauseOverlay = paused && (
+    <div className="overlay" role="dialog" aria-modal="true" aria-label="Pause">
+      <div className="overlay-panel">
+        <p className="overlay-title">Pause</p>
+        <p className="overlay-sub">
+          {Math.floor(elapsed / 60)} min {elapsed % 60} s — le chrono est arrêté.
+        </p>
+        <button autoFocus className="btn btn-primary btn-big" onClick={() => setPaused(false)}>
+          Reprendre
+        </button>
+        <button className="link" onClick={quit}>
+          Quitter le bloc
+        </button>
+      </div>
+    </div>
+  );
+
+  // ---- Écran d'exposé : le cours lui-même ----
+  if (item.kind === 'expose') {
+    const step = item.step;
+    return (
+      <div className="screen session">
+        {header}
+        <div className="expose">
+          <h2 className="expose-title">{step.title}</h2>
+          {step.body.map((paragraph, i) => (
+            <p key={i} className="expose-body">
+              {paragraph}
+            </p>
+          ))}
+          {step.examples && step.examples.length > 0 && (
+            <div className="expose-examples">
+              {step.examples.map((ex, i) => (
+                <div key={i} className="expose-example">
+                  <span className="jp expose-jp" lang="ja">
+                    {ex.jp}
+                  </span>
+                  {ex.kana !== ex.jp && (
+                    <span className="jp expose-kana" lang="ja">
+                      {ex.kana}
+                    </span>
+                  )}
+                  <span className="expose-romaji">{ex.romaji}</span>
+                  <span className="expose-fr">{ex.fr}</span>
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+        <footer className="bottom-bar">
+          <button className="btn btn-primary btn-big" onClick={advance}>
+            Continuer
+          </button>
+        </footer>
+        {pauseOverlay}
+      </div>
+    );
+  }
+
+  // ---- Écran carte (fiche de découverte ou QCM) ----
+  if (!cardItem || !qcm) return null;
+  const card = cardItem.card;
   const isPhrase = card.kind === 'phrase';
   const showReading = isPhrase && card.kanji !== card.kana;
 
   return (
     <div className="screen session">
-      <header className="session-header">
-        <button className="icon-btn" onClick={quit} aria-label="Quitter le bloc">
-          ✕
-        </button>
-        <div
-          className="progress"
-          role="progressbar"
-          aria-valuemin={0}
-          aria-valuemax={items.length}
-          aria-valuenow={idx}
-          aria-label={`Progression du bloc ${plan.title}`}
-        >
-          <div className="progress-fill" style={{ width: `${progress * 100}%` }} />
-        </div>
-        <button className="icon-btn" onClick={() => setPaused(true)} aria-label="Mettre en pause">
-          ⏸
-        </button>
-      </header>
+      {header}
 
       <div className="session-meta">
-        <span className={`tag ${item.isNew ? 'tag-new' : ''}`}>
-          {item.isNew ? 'Nouveau' : 'Révision'}
+        <span className={`tag ${cardItem.isNew ? 'tag-new' : ''}`}>
+          {cardItem.tag ?? (cardItem.isNew ? 'Nouveau' : 'Révision')}
         </span>
         <span className="tag-family">
           {cardTheme(card) === plan.title ? plan.title : `${plan.title} · ${cardTheme(card)}`}
@@ -278,7 +356,7 @@ export function Session({
         </span>
       </div>
 
-      {item.intro && showIntro ? (
+      {cardItem.intro && showIntro ? (
         <>
           <div className="card-face">
             {card.kind === 'kana' ? (
@@ -363,7 +441,9 @@ export function Session({
                   className={cls}
                   disabled={answer !== null}
                   onClick={() =>
-                    setAnswer((prev) => prev ?? { choiceIndex: i, correct: choice.correct, at: Date.now() })
+                    setAnswer(
+                      (prev) => prev ?? { choiceIndex: i, correct: choice.correct, at: Date.now() },
+                    )
                   }
                 >
                   <span
@@ -393,22 +473,7 @@ export function Session({
         </>
       )}
 
-      {paused && (
-        <div className="overlay" role="dialog" aria-modal="true" aria-label="Pause">
-          <div className="overlay-panel">
-            <p className="overlay-title">Pause</p>
-            <p className="overlay-sub">
-              {Math.floor(elapsed / 60)} min {elapsed % 60} s — le chrono est arrêté.
-            </p>
-            <button autoFocus className="btn btn-primary btn-big" onClick={() => setPaused(false)}>
-              Reprendre
-            </button>
-            <button className="link" onClick={quit}>
-              Quitter le bloc
-            </button>
-          </div>
-        </div>
-      )}
+      {pauseOverlay}
     </div>
   );
 }

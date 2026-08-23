@@ -21,15 +21,21 @@ function range(from, to) {
   return s;
 }
 
-// Kanji réellement utilisés : scan des fichiers de contenu.
+// Kanji réellement utilisés : scan récursif des fichiers de contenu
+// (src/data/*.ts et les JSON générés, dont les leçons).
 async function collectKanji() {
-  const dataDir = 'src/data';
   const found = new Set();
-  for (const name of await fs.readdir(dataDir)) {
-    if (!name.endsWith('.ts')) continue;
-    const text = await fs.readFile(path.join(dataDir, name), 'utf8');
-    for (const m of text.matchAll(/[々一-鿿]/g)) found.add(m[0]);
+  async function walk(dir) {
+    for (const entry of await fs.readdir(dir, { withFileTypes: true })) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) await walk(full);
+      else if (/\.(ts|json)$/.test(entry.name)) {
+        const text = await fs.readFile(full, 'utf8');
+        for (const m of text.matchAll(/[々一-鿿]/g)) found.add(m[0]);
+      }
+    }
   }
+  await walk('src/data');
   return [...found].sort();
 }
 

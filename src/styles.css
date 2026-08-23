@@ -440,6 +440,62 @@ button {
   font-size: 17px;
 }
 
+/* ---------- exposés de leçon ---------- */
+
+.expose {
+  flex: 1;
+  overflow-y: auto;
+  padding: 14px 2px 8px;
+}
+
+.expose-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+
+.expose-body {
+  color: var(--text);
+  font-size: 15.5px;
+  line-height: 1.6;
+  margin: 0 0 10px;
+}
+
+.expose-examples {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.expose-example {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  border-left: 2px solid var(--line);
+  padding-left: 12px;
+}
+
+.expose-jp {
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.expose-kana {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.expose-romaji {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.expose-fr {
+  font-size: 14px;
+  margin-top: 2px;
+}
+
 .intro-french {
   font-size: 19px;
   font-weight: 600;

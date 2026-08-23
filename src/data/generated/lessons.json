@@ -1,0 +1,3313 @@
+{
+ "lessons": [
+  {
+   "id": "lecon-01-se-presenter",
+   "numero": 1,
+   "title": "Se présenter",
+   "fil": "Réussir sa première rencontre : dire qui on est, d'où on vient, et demander qui est l'autre.",
+   "steps": [
+    {
+     "kind": "expose",
+     "title": "わたしは〜です : la phrase minimale",
+     "body": [
+      "Toute la leçon tient en une phrase : わたしはフランスじんです — « je suis français ». Le mot わたし (moi) est posé comme thème par la petite particule は — qui s'écrit « ha » mais se lit toujours « wa » dans ce rôle. Vient ensuite l'information, puis です, le « c'est / je suis / il est » universel, toujours en fin de phrase.",
+      "Bonne nouvelle : pas d'article, pas de genre, pas de conjugaison par personne. です ne change jamais, que le thème soit moi, toi ou mon ami. La structure [thème] は [information] です portera la moitié de tes conversations de voyage.",
+      "Dernier réflexe à prendre : on omet わたし dès que le contexte suffit. フランスじんです tout seul veut déjà dire « je suis français » — on ne précise le thème que quand il change ou pour insister."
+     ],
+     "examples": [
+      {
+       "jp": "私はフランス人です",
+       "kana": "わたしはフランスじんです",
+       "romaji": "watashi wa furansujin desu",
+       "fr": "Je suis français."
+      },
+      {
+       "jp": "友達は日本人です",
+       "kana": "ともだちはにほんじんです",
+       "romaji": "tomodachi wa nihonjin desu",
+       "fr": "Mon ami est japonais."
+      },
+      {
+       "jp": "フランス人です",
+       "kana": "フランスじんです",
+       "romaji": "furansujin desu",
+       "fr": "Je suis français (le わたし est sous-entendu)."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "part:は",
+      "vocab:わたし",
+      "lecon:わたしはフランスじんです",
+      "vocab:にほんじん"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Le rituel de la rencontre",
+     "body": [
+      "Une première rencontre suit une chorégraphie fixe, toujours la même : はじめまして (« enchanté »), puis ton nom + です, puis どうぞよろしくおねがいします pour clore. Apprends l'enchaînement comme un seul bloc — c'est lui qu'on attend de toi, et il fait toujours son effet.",
+      "Si on te demande おなまえはなんですか (« comment vous appelez-vous ? »), tu reconnais la structure du jour : おなまえ (votre nom) est le thème marqué par は, なん (« quoi ») + ですか pose la question. Réponse : ton nom + です.",
+      "Deux blocs tout faits complètent la panoplie : フランスからきました (« je viens de France » — réaction enthousiaste garantie) et にほんははじめてです (« c'est ma première fois au Japon »). Le détail de から et du passé viendra plus tard : pour l'instant, sers-les tels quels."
+     ],
+     "examples": [
+      {
+       "jp": "はじめまして。ポールです。どうぞよろしくお願いします",
+       "kana": "はじめまして。ポールです。どうぞよろしくおねがいします",
+       "romaji": "hajimemashite. pōru desu. dōzo yoroshiku onegai shimasu",
+       "fr": "Enchanté, je m'appelle Paul, ravi de faire votre connaissance."
+      },
+      {
+       "jp": "お名前は何ですか",
+       "kana": "おなまえはなんですか",
+       "romaji": "onamae wa nan desu ka",
+       "fr": "Comment vous appelez-vous ?"
+      },
+      {
+       "jp": "フランスから来ました。日本は初めてです",
+       "kana": "フランスからきました。にほんははじめてです",
+       "romaji": "furansu kara kimashita. nihon wa hajimete desu",
+       "fr": "Je viens de France, c'est ma première fois au Japon."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "phrase:はじめまして",
+      "phrase:どうぞよろしくおねがいします",
+      "phrase:おなまえはなんですか",
+      "phrase:フランスからきました",
+      "phrase:にほんははじめてです"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Les mots des gens",
+     "body": [
+      "Pour parler des gens, cinq mots : ひと (personne), ともだち (ami), かぞく (famille), こども (enfant), et la question だれ (qui). Avec la structure du jour, tu combines déjà : ともだちです — « c'est un ami ».",
+      "La nationalité se fabrique toute seule : pays + じん. にほんじん = Japonais, フランスじん = Français. Retiens le mécanisme, il marche pour tous les pays.",
+      "だれですか (« qui est-ce ? ») réutilise la petite finale か que tu viens de croiser dans おなまえはなんですか : collée à la fin, elle transforme la phrase en question. On la détaillera très bientôt — pour l'instant, repère-la à l'oreille."
+     ],
+     "examples": [
+      {
+       "jp": "誰ですか",
+       "kana": "だれですか",
+       "romaji": "dare desu ka",
+       "fr": "Qui est-ce ?"
+      },
+      {
+       "jp": "友達です",
+       "kana": "ともだちです",
+       "romaji": "tomodachi desu",
+       "fr": "C'est un ami."
+      },
+      {
+       "jp": "私はフランス人です。友達は日本人です",
+       "kana": "わたしはフランスじんです。ともだちはにほんじんです",
+       "romaji": "watashi wa furansujin desu. tomodachi wa nihonjin desu",
+       "fr": "Moi, je suis français ; mon ami, lui, est japonais."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "vocab:ひと",
+      "vocab:だれ",
+      "vocab:ともだち",
+      "vocab:かぞく",
+      "vocab:こども"
+     ]
+    }
+   ],
+   "newCards": [
+    {
+     "kanji": "私はフランス人です",
+     "kana": "わたしはフランスじんです",
+     "romaji": "watashi wa furansujin desu",
+     "french": "Je suis français",
+     "note": "La phrase d'identité modèle : [thème] は [information] です. La particule は se lit « wa ». Remplace フランス人 par ce que tu veux dire de toi.",
+     "skill": "production"
+    }
+   ]
+  },
+  {
+   "id": "lecon-02-designer-demander",
+   "numero": 2,
+   "title": "Désigner et demander",
+   "fil": "Obtenir n'importe quoi en le pointant du doigt : kore o kudasai.",
+   "steps": [
+    {
+     "kind": "expose",
+     "title": "〜をください : obtenir ce qu'on veut",
+     "body": [
+      "La particule を (lue « o ») marque ce que tu demandes : [chose] をください — « donnez-moi [chose], s'il vous plaît ». C'est LA formule pour commander et acheter : おみずをください, et te voilà servi.",
+      "〜をおねがいします rend la même demande plus douce — préfère-la pour les services et tout ce qui dérange un peu. Et おねがいします tout seul est un « oui, s'il vous plaît » qui valide poliment ce qu'on te propose.",
+      "Le を rejoint le は de la leçon 1 dans ta collection de particules : ces petits mots collés après un nom indiquent son rôle dans la phrase. C'est le squelette du japonais — chaque leçon en ajoutera."
+     ],
+     "examples": [
+      {
+       "jp": "お水をください",
+       "kana": "おみずをください",
+       "romaji": "omizu o kudasai",
+       "fr": "De l'eau, s'il vous plaît."
+      },
+      {
+       "jp": "お茶をお願いします",
+       "kana": "おちゃをおねがいします",
+       "romaji": "ocha o onegai shimasu",
+       "fr": "Du thé, s'il vous plaît."
+      },
+      {
+       "jp": "お願いします",
+       "kana": "おねがいします",
+       "romaji": "onegai shimasu",
+       "fr": "Oui, s'il vous plaît (pour accepter ce qu'on te propose)."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "part:を",
+      "motif:〜をください",
+      "motif:〜をおねがいします",
+      "phrase:おねがいします"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "これ・それ・あれ : le pouvoir de pointer",
+     "body": [
+      "Trois mots pour désigner sans connaître le nom : これ (près de moi), それ (près de toi), あれ (loin de nous deux). La distance se mesure depuis les interlocuteurs — ce que tient le vendeur, c'est それ.",
+      "Combiné avec をください, c'est l'arme absolue du voyageur : これをください en pointant la vitrine, le menu, l'étagère. Aucune honte à avoir — les Japonais le font aussi."
+     ],
+     "examples": [
+      {
+       "jp": "これをください",
+       "kana": "これをください",
+       "romaji": "kore o kudasai",
+       "fr": "Ça (près de moi), s'il vous plaît."
+      },
+      {
+       "jp": "それをください",
+       "kana": "それをください",
+       "romaji": "sore o kudasai",
+       "fr": "Ça (près de vous), s'il vous plaît."
+      },
+      {
+       "jp": "あれをお願いします",
+       "kana": "あれをおねがいします",
+       "romaji": "are o onegai shimasu",
+       "fr": "Celui de là-bas, s'il vous plaît."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "lecon:これ・それ・あれ",
+      "phrase:これをください",
+      "vocab:みず",
+      "phrase:おみずをください",
+      "vocab:おちゃ"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "これはなんですか : s'informer avant de demander",
+     "body": [
+      "Devant l'inconnu — un plat, un objet, une pancarte — demande : これはなんですか, « qu'est-ce que c'est ? ». Tu reconnais toute la leçon 1 : これ est le thème marqué par は, なん (« quoi ») tient la place de l'information, ですか pose la question.",
+      "Le motif général 〜はなんですか s'applique à tout ce que tu veux identifier. Et une fois la réponse obtenue, la boucle se referme : これをください."
+     ],
+     "examples": [
+      {
+       "jp": "これは何ですか",
+       "kana": "これはなんですか",
+       "romaji": "kore wa nan desu ka",
+       "fr": "Qu'est-ce que c'est ?"
+      },
+      {
+       "jp": "それは何ですか",
+       "kana": "それはなんですか",
+       "romaji": "sore wa nan desu ka",
+       "fr": "Qu'est-ce que c'est, là, près de vous ?"
+      },
+      {
+       "jp": "お茶です",
+       "kana": "おちゃです",
+       "romaji": "ocha desu",
+       "fr": "C'est du thé (la réponse type : le thème est sous-entendu)."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "vocab:なに",
+      "motif:〜はなんですか",
+      "phrase:これはなんですか"
+     ]
+    }
+   ],
+   "newCards": [
+    {
+     "kanji": "これ・それ・あれ",
+     "kana": "これ・それ・あれ",
+     "romaji": "kore sore are",
+     "french": "ceci · cela · là-bas",
+     "note": "Trois distances : kore = près de moi, sore = près de toi, are = loin de nous deux. En pointant + をください, tu peux tout obtenir.",
+     "skill": "production"
+    }
+   ]
+  },
+  {
+   "id": "lecon-03-se-faire-comprendre",
+   "numero": 3,
+   "title": "Se faire comprendre",
+   "fil": "Survivre à une conversation trop rapide : ralentir, faire répéter, avouer qu'on ne comprend pas.",
+   "steps": [
+    {
+     "kind": "expose",
+     "title": "か : le point d'interrogation parlé",
+     "body": [
+      "Le japonais transforme n'importe quelle affirmation en question avec une seule syllabe : か, collée à la fin. わかります (« je comprends ») → わかりますか (« vous comprenez ? »). Aucune inversion, aucun mot en plus, aucun changement d'ordre — tu la pratiques déjà depuis これはなんですか.",
+      "On répond par le verbe lui-même, pas par un simple oui/non : わかりました (« compris ! ») ou わかりません (« je ne comprends pas »). Avouer qu'on ne comprend pas n'a rien de gênant au Japon — c'est le silence qui embarrasse."
+     ],
+     "examples": [
+      {
+       "jp": "分かりますか",
+       "kana": "わかりますか",
+       "romaji": "wakarimasu ka",
+       "fr": "Vous comprenez ?"
+      },
+      {
+       "jp": "分かりました",
+       "kana": "わかりました",
+       "romaji": "wakarimashita",
+       "fr": "Compris !"
+      },
+      {
+       "jp": "これはお茶ですか",
+       "kana": "これはおちゃですか",
+       "romaji": "kore wa ocha desu ka",
+       "fr": "C'est du thé ?"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "verbe:わかります",
+      "phrase:わかりました",
+      "phrase:わかりません"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "La trousse de secours du non-japonophone",
+     "body": [
+      "Annonce la couleur d'emblée : にほんごがすこししかはなせません — « je ne parle qu'un petit peu japonais ». Cette phrase déclenche instantanément patience et bienveillance. Retiens-la comme un bloc — la particule が qui s'y cache sera décortiquée plus tard.",
+      "Pour tester le terrain : えいごがはなせますか (« parlez-vous anglais ? »). C'est la question en か du jour, appliquée au verbe はなします (parler).",
+      "Ensuite, pilote le débit : ゆっくりおねがいします (plus lentement) et もういちどおねがいします (encore une fois). Deux demandes dont tu connais déjà le moteur — おねがいします — et qui sauvent toutes les conversations."
+     ],
+     "examples": [
+      {
+       "jp": "日本語が少ししか話せません",
+       "kana": "にほんごがすこししかはなせません",
+       "romaji": "nihongo ga sukoshi shika hanasemasen",
+       "fr": "Je ne parle qu'un tout petit peu japonais."
+      },
+      {
+       "jp": "英語が話せますか",
+       "kana": "えいごがはなせますか",
+       "romaji": "eigo ga hanasemasu ka",
+       "fr": "Parlez-vous anglais ?"
+      },
+      {
+       "jp": "ゆっくりお願いします",
+       "kana": "ゆっくりおねがいします",
+       "romaji": "yukkuri onegai shimasu",
+       "fr": "Plus lentement, s'il vous plaît."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "verbe:はなします",
+      "phrase:にほんごがすこししかはなせません",
+      "phrase:えいごがはなせますか",
+      "phrase:ゆっくりおねがいします",
+      "phrase:もういちどおねがいします"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Dire ce qu'on ne peut pas — et aborder quelqu'un",
+     "body": [
+      "〜ができません exprime une incapacité générale : にほんごができません — « le japonais, je ne sais pas ». Le motif marche pour toute compétence. La finale 〜ません, que tu entends aussi dans わかりません et はなせません, est la marque du négatif poli — on l'étudiera pour de bon plus tard.",
+      "Pour aborder quelqu'un dans la rue ou appeler le staff : すみません, puis ちょっといいですか — « je peux vous déranger un instant ? ». Littéralement une affirmation (ちょっといいです) plus ton か tout neuf.",
+      "Et pour rassurer ou décliner en douceur, だいじょうぶです fait tout : « ça va », « pas de souci », « non merci, ça ira ». Le couteau suisse de la sérénité."
+     ],
+     "examples": [
+      {
+       "jp": "日本語ができません",
+       "kana": "にほんごができません",
+       "romaji": "nihongo ga dekimasen",
+       "fr": "Je ne sais pas parler japonais."
+      },
+      {
+       "jp": "ちょっといいですか",
+       "kana": "ちょっといいですか",
+       "romaji": "chotto ii desu ka",
+       "fr": "Je peux vous déranger un instant ?"
+      },
+      {
+       "jp": "大丈夫です",
+       "kana": "だいじょうぶです",
+       "romaji": "daijōbu desu",
+       "fr": "Ça va, pas de souci."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "motif:〜ができません",
+      "phrase:ちょっといいですか",
+      "phrase:だいじょうぶです"
+     ]
+    }
+   ],
+   "newCards": []
+  },
+  {
+   "id": "lecon-04-existence-et-lieu",
+   "numero": 4,
+   "title": "Trouver ce qu'on cherche",
+   "fil": "Demander si une chose existe et où elle se trouve — la question la plus utile du voyage.",
+   "steps": [
+    {
+     "kind": "expose",
+     "title": "あります・います : exister en japonais",
+     "body": [
+      "Le japonais dit « il y a » avec deux verbes : あります pour les choses et les lieux, います pour ce qui vit — gens et animaux. みずがあります (il y a de l'eau), こどもがいます (il y a un enfant). Si tu les mélanges on te comprendra quand même, mais l'oreille japonaise tique.",
+      "La question 〜はありますか (« avez-vous… ? / y a-t-il… ? ») vérifie qu'une chose existe avant de la demander. C'est la question d'entrée dans toutes les boutiques : おちゃはありますか — et si la réponse est あります, tu enchaînes avec un をください de la leçon 2."
+     ],
+     "examples": [
+      {
+       "jp": "お茶はありますか",
+       "kana": "おちゃはありますか",
+       "romaji": "ocha wa arimasu ka",
+       "fr": "Avez-vous du thé ?"
+      },
+      {
+       "jp": "水があります",
+       "kana": "みずがあります",
+       "romaji": "mizu ga arimasu",
+       "fr": "Il y a de l'eau."
+      },
+      {
+       "jp": "子供がいます",
+       "kana": "こどもがいます",
+       "romaji": "kodomo ga imasu",
+       "fr": "Il y a un enfant."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "verbe:あります",
+      "verbe:います",
+      "motif:〜はありますか"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "どこですか : demander où",
+     "body": [
+      "どこ veut dire « où ». Branché sur la structure que tu connais par cœur, ça donne [lieu] はどこですか — « où est [lieu] ? ». C'est probablement la question que tu poseras le plus souvent au Japon.",
+      "Deux urgences du voyageur à connaître en bloc : えきはどこですか (où est la gare ?) et おてあらいはどこですか (où sont les toilettes ? — おてあらい est la façon élégante de le dire, comprise partout).",
+      "Le motif est totalement productif : tout nom appris peut s'y glisser. Perdu au rayon boissons ? おちゃはどこですか."
+     ],
+     "examples": [
+      {
+       "jp": "駅はどこですか",
+       "kana": "えきはどこですか",
+       "romaji": "eki wa doko desu ka",
+       "fr": "Où est la gare ?"
+      },
+      {
+       "jp": "お手洗いはどこですか",
+       "kana": "おてあらいはどこですか",
+       "romaji": "otearai wa doko desu ka",
+       "fr": "Où sont les toilettes ?"
+      },
+      {
+       "jp": "お茶はどこですか",
+       "kana": "おちゃはどこですか",
+       "romaji": "ocha wa doko desu ka",
+       "fr": "Où est le thé ? (dans un magasin)"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "vocab:どこ",
+      "motif:〜はどこですか",
+      "vocab:えき",
+      "phrase:えきはどこですか",
+      "phrase:おてあらいはどこですか"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Comprendre la réponse : ici, là, à côté",
+     "body": [
+      "À どこですか, on te répondra en pointant : ここ (ici, où je suis), そこ (là, près de toi), あそこ (là-bas, loin de nous deux). C'est la même série en trois distances que これ・それ・あれ — le japonais adore ce système, et どこ en est la question assortie.",
+      "Autour de toi, cinq repères : まえ (devant), うしろ (derrière), なか (dedans), そと (dehors), となり (à côté). Pour l'instant, apprends à les reconnaître seuls — となりです, « c'est à côté » ; le mot-liant pour dire « devant la gare » arrive dans quelques leçons.",
+      "Écoute la réponse en entier mais accroche-toi aux repères : un あそこ accompagné d'un geste du bras t'en dira souvent plus que la phrase complète."
+     ],
+     "examples": [
+      {
+       "jp": "駅はあそこです",
+       "kana": "えきはあそこです",
+       "romaji": "eki wa asoko desu",
+       "fr": "La gare est là-bas."
+      },
+      {
+       "jp": "お手洗いは外です",
+       "kana": "おてあらいはそとです",
+       "romaji": "otearai wa soto desu",
+       "fr": "Les toilettes sont dehors."
+      },
+      {
+       "jp": "隣です",
+       "kana": "となりです",
+       "romaji": "tonari desu",
+       "fr": "C'est juste à côté."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "lecon:ここ・そこ・あそこ",
+      "vocab:まえ",
+      "vocab:うしろ",
+      "vocab:なか",
+      "vocab:そと",
+      "vocab:となり"
+     ]
+    }
+   ],
+   "newCards": [
+    {
+     "kanji": "ここ・そこ・あそこ",
+     "kana": "ここ・そこ・あそこ",
+     "romaji": "koko soko asoko",
+     "french": "ici · là · là-bas",
+     "note": "La série lieu de これ・それ・あれ : koko = où je suis, soko = où tu es, asoko = loin de nous deux. La question assortie : doko (où ?).",
+     "skill": "production"
+    }
+   ]
+  },
+  {
+   "id": "lecon-05-se-deplacer",
+   "numero": 5,
+   "title": "Se déplacer",
+   "fil": "Dire où l'on va et vérifier qu'on monte dans le bon train.",
+   "steps": [
+    {
+     "kind": "expose",
+     "title": "Aller quelque part : lieu + に + verbe",
+     "body": [
+      "Pour dire où tu vas, le japonais place la destination avant le verbe, suivie de la petite particule に : えきにいきます — « je vais à la gare ». に joue le rôle de « à » ou « vers », mais elle se colle après le lieu, jamais avant. Le verbe, lui, ferme toujours la phrase.",
+      "Trois verbes couvrent tous les déplacements : いきます (aller — on s'éloigne), きます (venir — le mouvement se rapproche de toi), et かえります (rentrer à son point d'attache : le ホテル, chez soi, la France). Ajoute あるきます (marcher) pour les trajets à pied.",
+      "Tu verras parfois へ à la place de に. Elle se lit « e » — jamais « he » — et marque la direction. Pour le voyageur, les deux sont interchangeables ; に est simplement plus fréquente. La formule à retenir : lieu + に + verbe de déplacement."
+     ],
+     "examples": [
+      {
+       "jp": "駅に行きます。",
+       "kana": "えきにいきます。",
+       "romaji": "eki ni ikimasu.",
+       "fr": "Je vais à la gare."
+      },
+      {
+       "jp": "新宿へ行きます。",
+       "kana": "しんじゅくへいきます。",
+       "romaji": "shinjuku e ikimasu.",
+       "fr": "Je vais à Shinjuku (avec la variante へ)."
+      },
+      {
+       "jp": "ホテルに帰ります。",
+       "kana": "ホテルにかえります。",
+       "romaji": "hoteru ni kaerimasu.",
+       "fr": "Je rentre à l'hôtel."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "part:に",
+      "verbe:いきます",
+      "verbe:きます",
+      "verbe:かえります",
+      "part:へ",
+      "verbe:あるきます"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Le bon train : vérifier avant de monter",
+     "body": [
+      "Le réflexe qui sauve un après-midi entier : avant de monter, demande このでんしゃはしんじゅくにいきますか — « ce train va-t-il à Shinjuku ? ». La recette est transparente : この (ce) + véhicule + は + destination + にいきますか. Remplace Shinjuku par ta destination, et le tour est joué.",
+      "La réponse tient en un mot : はい、いきます — ou いきません, « il n'y va pas ». Cette négation en 〜ません est au programme de la leçon 11 ; pour l'instant, sache seulement la reconnaître : un verbe en ません = non.",
+      "Le parc des véhicules : でんしゃ (train urbain), ちかてつ (métro), バス, タクシー et じてんしゃ (vélo). On vérifie la destination avec いきますか, et on guette l'arrivée avec きます : バスはきますか — « il arrive, ce bus ? »."
+     ],
+     "examples": [
+      {
+       "jp": "この電車は新宿に行きますか？",
+       "kana": "このでんしゃはしんじゅくにいきますか？",
+       "romaji": "kono densha wa shinjuku ni ikimasu ka?",
+       "fr": "Ce train va-t-il à Shinjuku ?"
+      },
+      {
+       "jp": "このバスは駅に行きますか？",
+       "kana": "このバスはえきにいきますか？",
+       "romaji": "kono basu wa eki ni ikimasu ka?",
+       "fr": "Ce bus va-t-il à la gare ?"
+      },
+      {
+       "jp": "バスは来ますか？",
+       "kana": "バスはきますか？",
+       "romaji": "basu wa kimasu ka?",
+       "fr": "Le bus vient-il ?"
+      },
+      {
+       "jp": "タクシー？いいえ、歩きます。",
+       "kana": "タクシー？いいえ、あるきます。",
+       "romaji": "takushī? iie, arukimasu.",
+       "fr": "Un taxi ? Non, je marche."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "vocab:でんしゃ",
+      "vocab:ちかてつ",
+      "vocab:バス",
+      "vocab:タクシー",
+      "vocab:じてんしゃ",
+      "phrase:このでんしゃはしんじゅくにいきますか"
+     ]
+    }
+   ],
+   "newCards": []
+  },
+  {
+   "id": "lecon-06-compter",
+   "numero": 6,
+   "title": "Compter",
+   "fil": "Lire n'importe quel prix japonais : de 1 à 99 999 avec treize mots.",
+   "steps": [
+    {
+     "kind": "expose",
+     "title": "Dix chiffres pour aller jusqu'à 99",
+     "body": [
+      "Le japonais compte en briques : dix chiffres à connaître, et tout le reste s'assemble mécaniquement. いち、に、さん… jusqu'à じゅう (10). C'est plus régulier qu'en français : pas de « soixante-dix » ni de « quatre-vingt-dix » à l'horizon.",
+      "Trois chiffres ont plusieurs lectures ; retiens les lectures sûres : よん (4), なな (7), きゅう (9). Les variantes し, しち et く existent, mais on les évite — し est l'homophone de « mort », et しち se confond avec いち à l'oreille.",
+      "La combinaison : 11 se dit « dix-un » (じゅういち), 20 « deux-dix » (にじゅう), 25 « deux-dix-cinq » (にじゅうご). Avec ce seul mécanisme, tu comptes jusqu'à 99. Essaie 47 : よんじゅうなな — quatre-dix-sept."
+     ],
+     "examples": [
+      {
+       "jp": "十一",
+       "kana": "じゅういち",
+       "romaji": "jūichi",
+       "fr": "onze (dix-un)"
+      },
+      {
+       "jp": "二十",
+       "kana": "にじゅう",
+       "romaji": "nijū",
+       "fr": "vingt (deux-dix)"
+      },
+      {
+       "jp": "二十五",
+       "kana": "にじゅうご",
+       "romaji": "nijūgo",
+       "fr": "vingt-cinq (deux-dix-cinq)"
+      },
+      {
+       "jp": "四十七",
+       "kana": "よんじゅうなな",
+       "romaji": "yonjūnana",
+       "fr": "quarante-sept"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "vocab:いち",
+      "vocab:に",
+      "vocab:さん",
+      "vocab:よん",
+      "vocab:ご",
+      "vocab:ろく",
+      "vocab:なな",
+      "vocab:はち",
+      "vocab:きゅう",
+      "vocab:じゅう"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "ひゃく、せん、まん : lire les prix",
+     "body": [
+      "Trois mots ouvrent les grands nombres : ひゃく (100), せん (1 000) et まん (10 000). Même mécanique de combinaison : 300 = さんびゃく, 5 000 = ごせん. Le japonais compte par paquets de dix mille — まん est l'unité reine des prix : いちまん de yens (l'unité えん arrive à la leçon 7), c'est grosso modo 60 €.",
+      "L'oreille doit accepter quelques sons qui changent : 300 se dit さんびゃく (pas さんひゃく), 600 ろっぴゃく, 800 はっぴゃく, et 3 000 さんぜん. Rien à produire parfaitement — il suffit de les reconnaître quand la caisse annonce le total.",
+      "Un nombre s'égrène de gauche à droite, comme en français : 2 500 = にせんごひゃく, « deux-mille-cinq-cents ». Entraîne-toi sur les étiquettes des vitrines : tout le Japon devient ton cahier d'exercices."
+     ],
+     "examples": [
+      {
+       "jp": "三百",
+       "kana": "さんびゃく",
+       "romaji": "sanbyaku",
+       "fr": "trois cents"
+      },
+      {
+       "jp": "六百",
+       "kana": "ろっぴゃく",
+       "romaji": "roppyaku",
+       "fr": "six cents"
+      },
+      {
+       "jp": "五千",
+       "kana": "ごせん",
+       "romaji": "gosen",
+       "fr": "cinq mille"
+      },
+      {
+       "jp": "一万",
+       "kana": "いちまん",
+       "romaji": "ichiman",
+       "fr": "dix mille (l'unité clé des prix)"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "vocab:ひゃく",
+      "vocab:せん",
+      "vocab:まん"
+     ]
+    }
+   ],
+   "newCards": []
+  },
+  {
+   "id": "lecon-07-payer",
+   "numero": 7,
+   "title": "Payer",
+   "fil": "Passer en caisse sans stress : demander le prix, comprendre la réponse, choisir carte ou espèces.",
+   "steps": [
+    {
+     "kind": "expose",
+     "title": "いくらですか : demander le prix",
+     "body": [
+      "いくらですか — « combien ça coûte ? » — se suffit à lui-même : tu montres l'objet et tu demandes. Pour préciser, les leçons 1 et 3 reviennent en renfort : これはいくらですか, « et ceci, combien ? ». Tout ce qui porte un prix peut prendre la place de これ.",
+      "La réponse tombera en 〜えん : せんえんです (1 000), にせんごひゃくえんです (2 500). Le mot se prononce « en » — jamais « yen ». C'est ici que la leçon 6 paie : les nombres annoncés en caisse deviennent des amis. En cas de doute, l'écran de la caisse affiche toujours le total.",
+      "Ne confonds pas いくら et いくつ : le premier interroge le prix, le second la quantité (« combien d'unités ? »). L'un vide le portefeuille, l'autre remplit le sac."
+     ],
+     "examples": [
+      {
+       "jp": "これはいくらですか？",
+       "kana": "これはいくらですか？",
+       "romaji": "kore wa ikura desu ka?",
+       "fr": "Combien coûte ceci ?"
+      },
+      {
+       "jp": "千円です。",
+       "kana": "せんえんです。",
+       "romaji": "sen’en desu.",
+       "fr": "Ça fait 1 000 yens."
+      },
+      {
+       "jp": "二千五百円です。",
+       "kana": "にせんごひゃくえんです。",
+       "romaji": "nisen gohyaku-en desu.",
+       "fr": "Ça fait 2 500 yens."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "phrase:いくらですか",
+      "motif:〜はいくらですか",
+      "vocab:〜えん",
+      "vocab:いくつ"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Carte ou espèces : le rituel de la caisse",
+     "body": [
+      "Deux verbes pour l'acte d'achat : かいます (acheter) et はらいます (payer). これをかいます — « je prends ça » : décision annoncée, il ne reste qu'à régler.",
+      "La carte passe presque partout en ville, mais demande d'abord : カードでいいですか — « je peux payer par carte ? ». Dans les petits restaurants et les temples, dégaine plutôt げんきんだけですか (« espèces seulement ? ») pour éviter la mauvaise surprise au moment de l'addition. Entre amis, べつべつにできますか — « peut-on payer séparément ? » — est parfaitement accepté.",
+      "Si le さいふ (portefeuille) est à sec : direction la ぎんこう (banque) — ou, plus simple, les ATM des konbini (7-Eleven en tête), qui acceptent les cartes étrangères."
+     ],
+     "examples": [
+      {
+       "jp": "これを買います。",
+       "kana": "これをかいます。",
+       "romaji": "kore o kaimasu.",
+       "fr": "J'achète ceci."
+      },
+      {
+       "jp": "カードでいいですか？",
+       "kana": "カードでいいですか？",
+       "romaji": "kādo de ii desu ka?",
+       "fr": "Je peux payer par carte ?"
+      },
+      {
+       "jp": "現金だけですか？",
+       "kana": "げんきんだけですか？",
+       "romaji": "genkin dake desu ka?",
+       "fr": "Vous ne prenez que les espèces ?"
+      },
+      {
+       "jp": "財布はどこですか？",
+       "kana": "さいふはどこですか？",
+       "romaji": "saifu wa doko desu ka?",
+       "fr": "Où est mon portefeuille ? (révision de la leçon 4 !)"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "verbe:かいます",
+      "verbe:はらいます",
+      "phrase:カードでいいですか",
+      "phrase:げんきんだけですか",
+      "phrase:べつべつにできますか",
+      "vocab:さいふ",
+      "vocab:ぎんこう"
+     ]
+    }
+   ],
+   "newCards": []
+  },
+  {
+   "id": "lecon-08-compteurs",
+   "numero": 8,
+   "title": "Compter les choses et les gens",
+   "fil": "Commander « deux bières » et annoncer « nous sommes deux » : les nombres appliqués au monde réel.",
+   "steps": [
+    {
+     "kind": "expose",
+     "title": "ひとつ、ふたつ : le compteur de secours",
+     "body": [
+      "En japonais, on ne dit pas « deux bières » mais « de la bière, deux unités » : ビールをふたつください. Le nombre se glisse entre を et ください — le schéma de commande universel : [objet] を [nombre] ください.",
+      "La série ひとつ・ふたつ・みっつ compte presque tout : plats, cafés, objets. En cas de doute sur le bon compteur, c'est ton joker — personne ne sourcillera. (La suite existe, よっつ = 4, いつつ = 5, mais de un à trois couvrent l'essentiel des commandes.)",
+      "Pour les petits objets (œufs, mandarines, boulettes), les Japonais emploient 〜こ : にこ = deux unités. Apprends à le reconnaître ; produire ひとつ・ふたつ reste toujours correct."
+     ],
+     "examples": [
+      {
+       "jp": "ビールを二つください。",
+       "kana": "ビールをふたつください。",
+       "romaji": "bīru o futatsu kudasai.",
+       "fr": "Deux bières, s'il vous plaît."
+      },
+      {
+       "jp": "これを三つください。",
+       "kana": "これをみっつください。",
+       "romaji": "kore o mittsu kudasai.",
+       "fr": "Trois comme ceci, s'il vous plaît."
+      },
+      {
+       "jp": "これを二個ください。",
+       "kana": "これをにこください。",
+       "romaji": "kore o niko kudasai.",
+       "fr": "Deux de ceux-ci, s'il vous plaît (petits objets)."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "vocab:ひとつ・ふたつ・みっつ",
+      "vocab:〜こ"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "ひとり、ふたり : compter les gens",
+     "body": [
+      "Les personnes ont leur propre série : ひとり (une), ふたり (deux), puis tout redevient régulier — さんにん (trois), よにん (quatre)… Seuls les deux premiers sont irréguliers : ce sont eux qu'il faut vraiment mémoriser.",
+      "Au restaurant, le staff t'accueille d'un なんめいさまですか — « combien de personnes ? », très poli — parfois d'un simple geste de doigts levés. La réponse rituelle : ふたりです, « nous sommes deux ». Seul : ひとりです. Deux doigts levés et un sourire font aussi parfaitement l'affaire."
+     ],
+     "examples": [
+      {
+       "jp": "二人です。",
+       "kana": "ふたりです。",
+       "romaji": "futari desu.",
+       "fr": "Nous sommes deux."
+      },
+      {
+       "jp": "一人です。",
+       "kana": "ひとりです。",
+       "romaji": "hitori desu.",
+       "fr": "Je suis seul."
+      },
+      {
+       "jp": "三人です。",
+       "kana": "さんにんです。",
+       "romaji": "sannin desu.",
+       "fr": "Nous sommes trois."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "vocab:ひとり・ふたり・さんにん",
+      "phrase:ふたりです"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "まい et ほん : les compteurs du voyageur",
+     "body": [
+      "〜まい compte les objets plats : billets, tickets, feuilles. À la gare, c'est LE compteur utile : きっぷをにまいください — « deux billets, s'il vous plaît ». Même schéma que d'habitude : objet + を + nombre-compteur + ください.",
+      "〜ほん compte les objets longs : bouteilles, parapluies. Son prononcé varie — いっぽん (1), にほん (2), さんぼん (3) : oui, « deux bouteilles » sonne exactement comme « Japon ». À reconnaître à l'oreille ; en cas de panne, ふたつ dépanne toujours.",
+      "Deux phrases toutes faites pour appliquer : はしをください — « des baguettes, s'il vous plaît » (au konbini, si on a oublié de t'en donner) — et おかわりをください — « la même chose, encore une fois », pour faire recirculer riz, thé ou bière au restaurant."
+     ],
+     "examples": [
+      {
+       "jp": "切符を二枚ください。",
+       "kana": "きっぷをにまいください。",
+       "romaji": "kippu o nimai kudasai.",
+       "fr": "Deux billets, s'il vous plaît."
+      },
+      {
+       "jp": "ビールを二本ください。",
+       "kana": "ビールをにほんください。",
+       "romaji": "bīru o nihon kudasai.",
+       "fr": "Deux bouteilles de bière, s'il vous plaît."
+      },
+      {
+       "jp": "箸をください。",
+       "kana": "はしをください。",
+       "romaji": "hashi o kudasai.",
+       "fr": "Des baguettes, s'il vous plaît."
+      },
+      {
+       "jp": "おかわりをください。",
+       "kana": "おかわりをください。",
+       "romaji": "okawari o kudasai.",
+       "fr": "La même chose, encore une fois."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "vocab:〜まい",
+      "vocab:きっぷ",
+      "vocab:〜ほん",
+      "phrase:はしをください",
+      "phrase:おかわりをください"
+     ]
+    }
+   ],
+   "newCards": []
+  },
+  {
+   "id": "lecon-09-heure-calendrier",
+   "numero": 9,
+   "title": "L'heure et le calendrier",
+   "fil": "Ne rater ni le check-out ni le dernier train : demander et comprendre tous les horaires.",
+   "steps": [
+    {
+     "kind": "expose",
+     "title": "Dire l'heure : nombre + じ",
+     "body": [
+      "L'heure se fabrique avec ce que tu sais déjà compter : nombre + じ. さんじ = 3 h, じゅうじ = 10 h, じゅういちじ = 11 h. Les minutes suivent, avec 〜ふん : ごふん = 5 minutes. L'ordre est toujours heure puis minutes.",
+      "Trois pièges d'oreille : 4 h se dit よじ (jamais yonji), 9 h se dit くじ (jamais kyūji), et ふん devient ぷん après certains nombres — じゅっぷん (10 min), さんじゅっぷん (30 min). Pour la demie, un raccourci bien plus courant : はん juste après l'heure — さんじはん = 3 h 30.",
+      "Pour demander : いまなんじですか — quelle heure est-il ? Et le motif universel 〜はなんじですか accroche un horaire à n'importe quoi : le bus, le check-out, le petit-déjeuner. C'est la question qui sauve tes journées."
+     ],
+     "examples": [
+      {
+       "jp": "今何時ですか",
+       "kana": "いまなんじですか",
+       "romaji": "ima nanji desu ka",
+       "fr": "Quelle heure est-il ?"
+      },
+      {
+       "jp": "九時十分です",
+       "kana": "くじじゅっぷんです",
+       "romaji": "kuji juppun desu",
+       "fr": "Il est neuf heures dix."
+      },
+      {
+       "jp": "四時半です",
+       "kana": "よじはんです",
+       "romaji": "yoji han desu",
+       "fr": "Il est quatre heures et demie."
+      },
+      {
+       "jp": "バスは何時ですか",
+       "kana": "バスはなんじですか",
+       "romaji": "basu wa nanji desu ka",
+       "fr": "Le bus est à quelle heure ?"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "vocab:いま",
+      "vocab:〜じ",
+      "vocab:〜ふん",
+      "lecon:はん",
+      "motif:〜はなんじですか"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Se situer : jours et moments",
+     "body": [
+      "Trois repères absolus : きょう (aujourd'hui), あした (demain), きのう (hier). Deux moments : あさ (le matin) et よる (le soir, la nuit). Ils se posent en début de phrase, sans particule : あした、きょうとにいきます.",
+      "Les jours de la semaine se terminent tous en 〜ようび : げつようび (lundi), かようび (mardi), すいようび (mercredi), もくようび (jeudi), きんようび (vendredi), どようび (samedi), にちようび (dimanche). Et しゅうまつ = le week-end.",
+      "いつ demande « quand » sans exiger une heure précise — la bonne question pour un jour, une date, un moment. きのう prendra toute sa force quand tu sauras parler au passé, plus loin dans le parcours ; pour l'instant, apprends à le reconnaître dans les réponses."
+     ],
+     "examples": [
+      {
+       "jp": "今日は土曜日です",
+       "kana": "きょうはどようびです",
+       "romaji": "kyō wa doyōbi desu",
+       "fr": "Aujourd'hui, c'est samedi."
+      },
+      {
+       "jp": "明日、京都に行きます",
+       "kana": "あした、きょうとにいきます",
+       "romaji": "ashita, kyōto ni ikimasu",
+       "fr": "Demain, je vais à Kyōto."
+      },
+      {
+       "jp": "週末はどこに行きますか",
+       "kana": "しゅうまつはどこにいきますか",
+       "romaji": "shūmatsu wa doko ni ikimasu ka",
+       "fr": "Où allez-vous ce week-end ?"
+      },
+      {
+       "jp": "いつフランスに帰りますか",
+       "kana": "いつフランスにかえりますか",
+       "romaji": "itsu furansu ni kaerimasu ka",
+       "fr": "Quand rentrez-vous en France ?"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "vocab:きょう",
+      "vocab:あした",
+      "vocab:きのう",
+      "vocab:あさ",
+      "vocab:よる",
+      "vocab:〜ようび",
+      "vocab:しゅうまつ",
+      "vocab:いつ"
+     ]
+    }
+   ],
+   "newCards": [
+    {
+     "kanji": "半",
+     "kana": "はん",
+     "romaji": "han",
+     "french": "… et demie",
+     "note": "san-ji han = 3 h 30 — plus courant que san-jup-pun. Se colle juste après l'heure : yo-ji han, ku-ji han.",
+     "skill": "production"
+    }
+   ]
+  },
+  {
+   "id": "lecon-10-restaurant-commander",
+   "numero": 10,
+   "title": "Au restaurant — commander",
+   "fil": "Dérouler tout le repas, de irasshaimase à l'addition, sans un mot d'anglais.",
+   "steps": [
+    {
+     "kind": "expose",
+     "title": "A の B — relier deux noms",
+     "body": [
+      "の relie deux noms, et l'ordre est toujours le même : A の B = le B de A. えいごのメニュー — littéralement « le menu d'anglais » → un menu en anglais. Le premier mot précise, le second est la chose dont on parle.",
+      "Avec わたし, の fait le possessif : わたしのパスポート = mon passeport. Pas de « mon / ma / mes » à apprendre — の fait tout le travail.",
+      "Le vrai pouvoir de の : recombiner tout ce que tu sais déjà. にほんのビール (une bière japonaise), にほんのおちゃ (le thé du Japon) — deux mots connus, un sens nouveau, sans rien apprendre de plus."
+     ],
+     "examples": [
+      {
+       "jp": "英語のメニューはありますか",
+       "kana": "えいごのメニューはありますか",
+       "romaji": "eigo no menyū wa arimasu ka",
+       "fr": "Avez-vous un menu en anglais ?"
+      },
+      {
+       "jp": "私のパスポートです",
+       "kana": "わたしのパスポートです",
+       "romaji": "watashi no pasupōto desu",
+       "fr": "C'est mon passeport."
+      },
+      {
+       "jp": "日本のビールをください",
+       "kana": "にほんのビールをください",
+       "romaji": "nihon no bīru o kudasai",
+       "fr": "Une bière japonaise, s'il vous plaît."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "part:の",
+      "vocab:ビール",
+      "phrase:えいごのメニューはありますか"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Entrer et commander",
+     "body": [
+      "いらっしゃいませ — le cri d'accueil, lancé partout. Aucune réponse attendue : un signe de tête suffit. On te demandera combien vous êtes : réponds avec les compteurs de personnes — ふたりです (nous sommes deux).",
+      "Ensuite, le menu : メニューをおねがいします — ou mieux, えいごのメニューはありますか. Et la question qui fait toujours plaisir : おすすめはなんですか (que recommandez-vous ?). Accepte la réponse avec enthousiasme.",
+      "Pour appeler le serveur, un すみません sonore est parfaitement normal ici — ou ちゅうもんおねがいします (je voudrais commander). Et le rituel d'izakaya : とりあえずビール, « une bière pour commencer », pendant qu'on réfléchit au reste."
+     ],
+     "examples": [
+      {
+       "jp": "二人です",
+       "kana": "ふたりです",
+       "romaji": "futari desu",
+       "fr": "Nous sommes deux."
+      },
+      {
+       "jp": "おすすめは何ですか",
+       "kana": "おすすめはなんですか",
+       "romaji": "osusume wa nan desu ka",
+       "fr": "Que recommandez-vous ?"
+      },
+      {
+       "jp": "とりあえずビールをください",
+       "kana": "とりあえずビールをください",
+       "romaji": "toriaezu bīru o kudasai",
+       "fr": "Une bière pour commencer."
+      },
+      {
+       "jp": "注文お願いします",
+       "kana": "ちゅうもんおねがいします",
+       "romaji": "chūmon onegai shimasu",
+       "fr": "Je voudrais commander."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "phrase:いらっしゃいませ",
+      "phrase:メニューをおねがいします",
+      "phrase:おすすめはなんですか",
+      "phrase:ちゅうもんおねがいします",
+      "phrase:とりあえずビールをください"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Encadrer le repas et payer",
+     "body": [
+      "Deux formules encadrent le repas : いただきます avant la première bouchée (se dit pour soi), et ごちそうさまでした en partant — adressé au staff, toujours très apprécié. Au passage : ごはん, c'est le riz cuit… et le repas en général.",
+      "Pour finir : おかいけいおねがいします (l'addition, s'il vous plaît). On paie souvent à la caisse en sortant, le ticket à la main — et pas de pourboire, jamais."
+     ],
+     "examples": [
+      {
+       "jp": "いただきます",
+       "kana": "いただきます",
+       "romaji": "itadakimasu",
+       "fr": "Bon appétit (avant de manger)."
+      },
+      {
+       "jp": "ごちそうさまでした",
+       "kana": "ごちそうさまでした",
+       "romaji": "gochisōsama deshita",
+       "fr": "Merci pour le repas."
+      },
+      {
+       "jp": "お会計お願いします",
+       "kana": "おかいけいおねがいします",
+       "romaji": "okaikei onegai shimasu",
+       "fr": "L'addition, s'il vous plaît."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "vocab:ごはん",
+      "phrase:いただきます",
+      "phrase:ごちそうさまでした",
+      "phrase:おかいけいおねがいします"
+     ]
+    }
+   ],
+   "newCards": []
+  },
+  {
+   "id": "lecon-11-regimes",
+   "numero": 11,
+   "title": "Dire ce qu'on ne mange pas",
+   "fil": "Manger selon ses règles : allergies, régimes, et « sans wasabi, s'il vous plaît ».",
+   "steps": [
+    {
+     "kind": "expose",
+     "title": "Dire non : 〜ます devient 〜ません",
+     "body": [
+      "La négation polie tient en une règle : 〜ます devient 〜ません. たべます → たべません, のみます → のみません. Tu la connais déjà sans le savoir : わかりません (je ne comprends pas), c'est exactement ce mécanisme.",
+      "にくはたべません — pourquoi は et pas を ? Ce は met la viande en contraste : « la viande, ça, je n'en mange pas » (sous-entendu : le reste, oui). C'est la façon naturelle d'annoncer une restriction.",
+      "Dis-le simplement, dès la commande, sans t'excuser ni te justifier — c'est clair, poli, et le staff a l'habitude."
+     ],
+     "examples": [
+      {
+       "jp": "魚を食べます",
+       "kana": "さかなをたべます",
+       "romaji": "sakana o tabemasu",
+       "fr": "Je mange du poisson."
+      },
+      {
+       "jp": "肉は食べません",
+       "kana": "にくはたべません",
+       "romaji": "niku wa tabemasen",
+       "fr": "Je ne mange pas de viande."
+      },
+      {
+       "jp": "ビールは飲みません",
+       "kana": "ビールはのみません",
+       "romaji": "bīru wa nomimasen",
+       "fr": "Je ne bois pas de bière."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "verbe:たべます",
+      "verbe:のみます",
+      "phrase:にくはたべません"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Enquêter sur l'assiette",
+     "body": [
+      "Devant une assiette mystérieuse : これはなんのにくですか — le の de la leçon précédente, entre なん et にく : « c'est la viande de quoi ? ». Dans la réponse, guette ぎゅうにく (bœuf), ぶたにく (porc), とりにく (poulet).",
+      "アレルギーがあります — littéralement « une allergie existe » : tu retrouves あります. Colle l'allergène juste devant : たまごアレルギーがあります (je suis allergique aux œufs).",
+      "Piège pour végétariens : le dashi, le bouillon de base de presque tous les plats, contient généralement du poisson. Un plat « aux légumes » n'est donc pas forcément végétarien — d'où l'utilité du motif suivant."
+     ],
+     "examples": [
+      {
+       "jp": "これは何の肉ですか",
+       "kana": "これはなんのにくですか",
+       "romaji": "kore wa nan no niku desu ka",
+       "fr": "C'est quelle viande ?"
+      },
+      {
+       "jp": "アレルギーがあります",
+       "kana": "アレルギーがあります",
+       "romaji": "arerugī ga arimasu",
+       "fr": "J'ai une allergie."
+      },
+      {
+       "jp": "卵アレルギーがあります",
+       "kana": "たまごアレルギーがあります",
+       "romaji": "tamago arerugī ga arimasu",
+       "fr": "Je suis allergique aux œufs."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "phrase:これはなんのにくですか",
+      "phrase:アレルギーがあります"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "〜ぬきで : sans tel ingrédient",
+     "body": [
+      "〜ぬきでおねがいします : « sans 〜, s'il vous plaît ». Un bloc tout fait — colle l'ingrédient devant ぬき : たまごぬきで (sans œuf), わさびぬきで (sans wasabi). Ça marche pour n'importe quel ingrédient, partout.",
+      "Avec les aliments de base — にく, さかな, やさい, たまご, パン — tu couvres l'essentiel des restrictions : allergie, régime ou simple aversion. Et tu peux combiner : にくはたべません, puis にくぬきでおねがいします — le problème, et sa solution."
+     ],
+     "examples": [
+      {
+       "jp": "卵抜きでお願いします",
+       "kana": "たまごぬきでおねがいします",
+       "romaji": "tamago nuki de onegai shimasu",
+       "fr": "Sans œuf, s'il vous plaît."
+      },
+      {
+       "jp": "わさび抜きでお願いします",
+       "kana": "わさびぬきでおねがいします",
+       "romaji": "wasabi nuki de onegai shimasu",
+       "fr": "Sans wasabi, s'il vous plaît."
+      },
+      {
+       "jp": "肉抜きでお願いします",
+       "kana": "にくぬきでおねがいします",
+       "romaji": "niku nuki de onegai shimasu",
+       "fr": "Sans viande, s'il vous plaît."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "vocab:にく",
+      "vocab:さかな",
+      "vocab:やさい",
+      "vocab:たまご",
+      "vocab:パン",
+      "motif:〜ぬきでおねがいします",
+      "phrase:たまごぬきでおねがいします"
+     ]
+    }
+   ],
+   "newCards": []
+  },
+  {
+   "id": "lecon-12-plats-et-gouts",
+   "numero": 12,
+   "title": "Les plats et les goûts",
+   "fil": "Lire un menu japonais et dire ce qu'on aime.",
+   "steps": [
+    {
+     "kind": "expose",
+     "title": "〜がすきです : dire ce qu'on aime",
+     "body": [
+      "ラーメンがすきです — j'aime les ramen. Ce qu'on aime est introduit par が, jamais par を : en japonais, le goût se dit comme un état — les ramen « sont aimés ».",
+      "Tu as déjà croisé が dans アレルギーがあります : が introduit ce qui existe, ce qu'on désigne, ce qu'on ressent. Face à は qui pose le décor, が pointe la chose.",
+      "Pour intensifier : だいすきです — j'adore. Pour demander : 〜がすきですか. La question revient sans cesse dans le small talk — にほんのごはんがすきですか — et ta réponse enthousiaste fera toujours plaisir."
+     ],
+     "examples": [
+      {
+       "jp": "ラーメンが好きです",
+       "kana": "ラーメンがすきです",
+       "romaji": "rāmen ga suki desu",
+       "fr": "J'aime les ramen."
+      },
+      {
+       "jp": "日本のビールが好きです",
+       "kana": "にほんのビールがすきです",
+       "romaji": "nihon no bīru ga suki desu",
+       "fr": "J'aime la bière japonaise."
+      },
+      {
+       "jp": "魚が好きですか",
+       "kana": "さかながすきですか",
+       "romaji": "sakana ga suki desu ka",
+       "fr": "Aimez-vous le poisson ?"
+      },
+      {
+       "jp": "寿司が大好きです",
+       "kana": "すしがだいすきです",
+       "romaji": "sushi ga daisuki desu",
+       "fr": "J'adore les sushis."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "part:が",
+      "motif:〜がすきです",
+      "vocab:ラーメン"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Lire le menu : les onze classiques",
+     "body": [
+      "Onze plats à reconnaître — sur un menu, une devanture, ou à l'oral. Il s'agit de les comprendre, pas de les réciter. Repère やき = grillé : やきとり (brochettes de poulet). Et les classiques : すし, さしみ (poisson cru), てんぷら (beignets), ぎょうざ (raviolis grillés).",
+      "Côté nouilles : ラーメン, うどん (épaisses, en bouillon), そば (fines, au sarrasin) — et oui, aspirer bruyamment ses nouilles est normal, même flatteur. どんぶり = grand bol de riz garni, abrégé 〜どん sur les menus : ぎゅうどん (au bœuf). カレー, le plat national officieux, doux et servi avec du riz. おにぎり, le déjeuner de konbini par excellence.",
+      "Avant de commander un plat inconnu : からいですか — c'est épicé ? Puis combine tout ce que tu sais : てんぷらうどんをください, ぎょうざをふたつください. Le menu entier est à toi."
+     ],
+     "examples": [
+      {
+       "jp": "辛いですか",
+       "kana": "からいですか",
+       "romaji": "karai desu ka",
+       "fr": "C'est épicé ?"
+      },
+      {
+       "jp": "カレーは辛いですか",
+       "kana": "カレーはからいですか",
+       "romaji": "karē wa karai desu ka",
+       "fr": "Le curry est-il épicé ?"
+      },
+      {
+       "jp": "餃子を二つください",
+       "kana": "ぎょうざをふたつください",
+       "romaji": "gyōza o futatsu kudasai",
+       "fr": "Deux gyōza, s'il vous plaît."
+      },
+      {
+       "jp": "天ぷらうどんをください",
+       "kana": "てんぷらうどんをください",
+       "romaji": "tenpura udon o kudasai",
+       "fr": "Un udon aux tempuras, s'il vous plaît."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "vocab:すし",
+      "vocab:さしみ",
+      "vocab:てんぷら",
+      "vocab:やきとり",
+      "vocab:ぎょうざ"
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "vocab:うどん",
+      "vocab:そば",
+      "vocab:どんぶり",
+      "vocab:カレー",
+      "vocab:おにぎり",
+      "phrase:からいですか"
+     ]
+    }
+   ],
+   "newCards": []
+  },
+  {
+   "id": "lecon-13-konbini",
+   "numero": 13,
+   "title": "Au konbini",
+   "fil": "Le ballet de la caisse konbini, répliques du staff comprises.",
+   "steps": [
+    {
+     "kind": "expose",
+     "title": "Demander une action : la forme て + ください",
+     "body": [
+      "Jusqu'ici tu sais demander une chose : 〜をください. Pour demander une action, le japonais met le verbe à la forme て et ajoute ください : あたためてください — réchauffez-le, s'il vous plaît. C'est la notion du jour, et elle ouvre une porte immense.",
+      "Pas de panique sur la mécanique : à ce stade, on apprend les formes て comme des blocs tout faits. まちます devient まって, あたためます devient あたためて. La règle de fabrication viendra plus tard, quand ton oreille aura déjà les modèles.",
+      "Deux blocs à retenir aujourd'hui : あたためて (réchauffer — au konbini on te le proposera d'ailleurs : あたためますか, réponds はい) et まって (attendre) : ちょっとまってください retient quelqu'un poliment. Le verbe つかいます (utiliser) entre aussi au stock — sa forme て servira dès la leçon 17."
+     ],
+     "examples": [
+      {
+       "jp": "温めてください",
+       "kana": "あたためてください",
+       "romaji": "atatamete kudasai",
+       "fr": "Réchauffez-le, s'il vous plaît."
+      },
+      {
+       "jp": "ちょっと待ってください",
+       "kana": "ちょっとまってください",
+       "romaji": "chotto matte kudasai",
+       "fr": "Attendez un instant, s'il vous plaît."
+      },
+      {
+       "jp": "これを温めてください",
+       "kana": "これをあたためてください",
+       "romaji": "kore o atatamete kudasai",
+       "fr": "Réchauffez ceci, s'il vous plaît."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "lecon:〜てください",
+      "phrase:あたためてください",
+      "verbe:まちます",
+      "lecon:ちょっとまってください",
+      "verbe:つかいます"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Le dialogue de caisse, réplique par réplique",
+     "body": [
+      "La caisse konbini est un mini-dialogue rituel — toujours le même. Première question quasi garantie : ふくろはいりますか — un sac ? Deux réponses possibles : ふくろをおねがいします si tu en veux un (payant, ~5 ¥), ふくろはいりません sinon. Ce いりません (« pas besoin ») est un mot en or.",
+      "Deuxième question : ポイントカードはおもちですか — avez-vous la carte de fidélité ? Réponse simple : ないです, ou だいじょうぶです. Tu n'as pas besoin de comprendre chaque mot, juste de reconnaître la mélodie de la question.",
+      "Pour finir : レシートはいりません refuse le ticket — le même いりません que pour le sac. Et si le staff te dit しょうしょうおまちください (un instant, je vous prie), aucune réponse n'est attendue : c'est la version très polie de まってください — tu y reconnais le verbe du jour."
+     ],
+     "examples": [
+      {
+       "jp": "袋をお願いします",
+       "kana": "ふくろをおねがいします",
+       "romaji": "fukuro o onegai shimasu",
+       "fr": "Un sac, s'il vous plaît."
+      },
+      {
+       "jp": "袋はいりません",
+       "kana": "ふくろはいりません",
+       "romaji": "fukuro wa irimasen",
+       "fr": "Pas besoin de sac."
+      },
+      {
+       "jp": "ポイントカードはお持ちですか",
+       "kana": "ポイントカードはおもちですか",
+       "romaji": "pointo kādo wa omochi desu ka",
+       "fr": "Avez-vous la carte de fidélité ? (dit par le staff)"
+      },
+      {
+       "jp": "レシートはいりません",
+       "kana": "レシートはいりません",
+       "romaji": "reshīto wa irimasen",
+       "fr": "Pas besoin du ticket."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "phrase:ふくろをおねがいします",
+      "phrase:ふくろはいりません",
+      "phrase:ポイントカードはおもちですか",
+      "phrase:レシートはいりません",
+      "phrase:しょうしょうおまちください"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Le konbini, mode d'emploi",
+     "body": [
+      "Le café de comptoir (コーヒー) est un rite konbini : on paie en caisse, puis on se sert à la machine. コーヒーをください suffit — la taille se règle en pointant.",
+      "もちかえりできますか — c'est possible à emporter ? — sert au konbini comme au restaurant. Au comptoir, on te posera parfois la question inverse : てんないで (sur place) ou おもちかえり (à emporter) ?",
+      "La personne derrière la caisse, c'est le てんいん — vendeur, serveur, staff : le mot passe-partout pour tous les commerces. Pour l'interpeller, comme toujours : すみません."
+     ],
+     "examples": [
+      {
+       "jp": "コーヒーをください",
+       "kana": "コーヒーをください",
+       "romaji": "kōhī o kudasai",
+       "fr": "Un café, s'il vous plaît."
+      },
+      {
+       "jp": "持ち帰りできますか",
+       "kana": "もちかえりできますか",
+       "romaji": "mochikaeri dekimasu ka",
+       "fr": "C'est possible à emporter ?"
+      },
+      {
+       "jp": "コンビニのコーヒーが好きです",
+       "kana": "コンビニのコーヒーがすきです",
+       "romaji": "konbini no kōhī ga suki desu",
+       "fr": "J'aime le café du konbini."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "vocab:コーヒー",
+      "phrase:もちかえりできますか",
+      "vocab:てんいん"
+     ]
+    }
+   ],
+   "newCards": [
+    {
+     "kanji": "〜てください",
+     "kana": "〜てください",
+     "romaji": "… te kudasai",
+     "french": "Faites …, s'il vous plaît",
+     "note": "Verbe en forme て + kudasai : la demande d'action. On apprend les formes て en blocs tout faits (atatamete, matte) — la règle de fabrication viendra plus tard.",
+     "skill": "production"
+    },
+    {
+     "kanji": "ちょっと待ってください",
+     "kana": "ちょっとまってください",
+     "romaji": "chotto matte kudasai",
+     "french": "Attendez un instant, s'il vous plaît",
+     "note": "Pour retenir quelqu'un ou gagner deux secondes. matte = forme て de machimasu. Sans chotto, plus pressant : matte kudasai !",
+     "skill": "production"
+    }
+   ]
+  },
+  {
+   "id": "lecon-14-train",
+   "numero": 14,
+   "title": "Prendre le train",
+   "fil": "Trouver son quai, sa correspondance et surtout le dernier train.",
+   "steps": [
+    {
+     "kind": "expose",
+     "title": "なん + compteur : la question universelle",
+     "body": [
+      "Tu connais les compteurs depuis la leçon 8 et l'heure depuis la leçon 9. La notion du jour tient en un mécanisme : なん (quoi) se colle devant n'importe quel compteur pour interroger. なんじ = quelle heure, なんえき = quelle station, なんばんせん = quelle voie.",
+      "En gare, ce mécanisme fait tout le travail : なんばんせんですか pour trouver son quai, つぎはなんえきですか pour vérifier où on est. La construction est toujours la même : [thème] + は + なん+compteur + ですか.",
+      "Et la question qui sauve la soirée : しゅうでんはなんじですか — à quelle heure est le dernier train ? Pas de métro la nuit au Japon, et le taxi de remplacement coûte une fortune."
+     ],
+     "examples": [
+      {
+       "jp": "何番線ですか",
+       "kana": "なんばんせんですか",
+       "romaji": "nanbansen desu ka",
+       "fr": "Quel quai / quelle voie ?"
+      },
+      {
+       "jp": "次は何駅ですか",
+       "kana": "つぎはなんえきですか",
+       "romaji": "tsugi wa nan eki desu ka",
+       "fr": "Quelle est la prochaine station ?"
+      },
+      {
+       "jp": "終電は何時ですか",
+       "kana": "しゅうでんはなんじですか",
+       "romaji": "shūden wa nanji desu ka",
+       "fr": "À quelle heure est le dernier train ?"
+      },
+      {
+       "jp": "今何時ですか",
+       "kana": "いまなんじですか",
+       "romaji": "ima nanji desu ka",
+       "fr": "Quelle heure est-il ?"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "phrase:なんばんせんですか",
+      "phrase:つぎはなんえきですか",
+      "phrase:しゅうでんはなんじですか"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Monter, descendre, recharger",
+     "body": [
+      "Deux verbes miroirs : のります (monter) et おります (descendre). On monte dans un véhicule avec に — la même particule que la destination de la leçon 5 : でんしゃにのります. Pour descendre, retiens le bloc つぎで (à la prochaine) : つぎでおります.",
+      "Le premier réflexe en gare : la carte IC (Suica, Pasmo). Quand elle est vide : チャージをおねがいします au guichet — les bornes automatiques ont un mode anglais.",
+      "Deux questions en どこ complètent la panoplie : きっぷうりばはどこですか pour la billetterie (きっぷ = billet, うりば = point de vente), のりかえはどこですか pour la correspondance — tu y reconnais のり, de のります."
+     ],
+     "examples": [
+      {
+       "jp": "電車に乗ります",
+       "kana": "でんしゃにのります",
+       "romaji": "densha ni norimasu",
+       "fr": "Je monte dans le train."
+      },
+      {
+       "jp": "次で降ります",
+       "kana": "つぎでおります",
+       "romaji": "tsugi de orimasu",
+       "fr": "Je descends à la prochaine."
+      },
+      {
+       "jp": "チャージをお願いします",
+       "kana": "チャージをおねがいします",
+       "romaji": "chāji o onegai shimasu",
+       "fr": "Une recharge (carte IC), s'il vous plaît."
+      },
+      {
+       "jp": "乗り換えはどこですか",
+       "kana": "のりかえはどこですか",
+       "romaji": "norikae wa doko desu ka",
+       "fr": "Où est la correspondance ?"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "verbe:のります",
+      "verbe:おります",
+      "phrase:チャージをおねがいします",
+      "phrase:きっぷうりばはどこですか",
+      "phrase:のりかえはどこですか"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Shinkansen et grands trajets",
+     "body": [
+      "Dans le しんかんせん, deux mondes : していせき (place réservée) et じゆうせき (voiture libre, sans réservation). していせきですか vérifie ton billet ou ton wagon ; sur le quai, des marquages au sol indiquent où s'arrêtent les voitures じゆうせき.",
+      "En voiture libre, avant de s'asseoir : ここはあいていますか — cette place est-elle libre ? La même phrase sert dans un café bondé.",
+      "Pour les grands trajets, l'axe complet : しんかんせん, ひこうき (avion), くうこう (aéroport). Et toujours le même に : くうこうにいきます, しんかんせんにのります."
+     ],
+     "examples": [
+      {
+       "jp": "指定席ですか",
+       "kana": "していせきですか",
+       "romaji": "shiteiseki desu ka",
+       "fr": "C'est une place réservée ?"
+      },
+      {
+       "jp": "ここは空いていますか",
+       "kana": "ここはあいていますか",
+       "romaji": "koko wa aite imasu ka",
+       "fr": "Cette place est-elle libre ?"
+      },
+      {
+       "jp": "新幹線に乗ります",
+       "kana": "しんかんせんにのります",
+       "romaji": "shinkansen ni norimasu",
+       "fr": "Je prends le shinkansen."
+      },
+      {
+       "jp": "空港に行きます",
+       "kana": "くうこうにいきます",
+       "romaji": "kūkō ni ikimasu",
+       "fr": "Je vais à l'aéroport."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "phrase:していせきですか",
+      "lecon:じゆうせき",
+      "phrase:ここはあいていますか",
+      "vocab:しんかんせん",
+      "vocab:ひこうき",
+      "vocab:くうこう"
+     ]
+    }
+   ],
+   "newCards": [
+    {
+     "kanji": "自由席",
+     "kana": "じゆうせき",
+     "romaji": "jiyūseki",
+     "french": "place libre (non réservée)",
+     "note": "L'inverse de shiteiseki. Au guichet : jiyūseki de onegai shimasu ; sur le quai, cherche les marquages jiyūseki pour les voitures sans réservation.",
+     "skill": "production"
+    }
+   ]
+  },
+  {
+   "id": "lecon-15-decrire",
+   "numero": 15,
+   "title": "Décrire",
+   "fil": "Dire comment c'est : grand, petit, cher, délicieux — et le demander avec dō desu ka.",
+   "steps": [
+    {
+     "kind": "expose",
+     "title": "L'adjectif en い se suffit",
+     "body": [
+      "L'adjectif japonais en い est autonome : pas de verbe « être » à conjuguer. おおきいです — c'est grand : l'adjectif + です, et la phrase est complète. En question, le か habituel : おおきいですか.",
+      "Devant un nom, il se pose tel quel, sans rien entre les deux : ちいさいえき — une petite gare. Ni accord, ni pluriel : le même おおきい sert partout.",
+      "Pour demander un avis ou un état : どうですか — c'est comment ? qu'en pensez-vous ? La réponse sera très souvent… un adjectif en い."
+     ],
+     "examples": [
+      {
+       "jp": "大きいです",
+       "kana": "おおきいです",
+       "romaji": "ōkii desu",
+       "fr": "C'est grand."
+      },
+      {
+       "jp": "この駅は大きいです",
+       "kana": "このえきはおおきいです",
+       "romaji": "kono eki wa ōkii desu",
+       "fr": "Cette gare est grande."
+      },
+      {
+       "jp": "小さい駅です",
+       "kana": "ちいさいえきです",
+       "romaji": "chiisai eki desu",
+       "fr": "C'est une petite gare."
+      },
+      {
+       "jp": "日本はどうですか",
+       "kana": "にほんはどうですか",
+       "romaji": "nihon wa dō desu ka",
+       "fr": "Comment trouvez-vous le Japon ?"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "vocab:おおきい",
+      "vocab:ちいさい",
+      "vocab:どう"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Cher ou bon marché, près ou loin",
+     "body": [
+      "Les adjectifs marchent par paires — apprends-les à deux, l'un rappelle l'autre. たかい (cher — aussi « haut ») et やすい (bon marché) : le duo du shopping. これはたかいです — et dès la leçon 16, tu sauras dire « trop cher ».",
+      "ちかい (proche) et とおい (loin) : le duo des trajets. えきはちかいですか — la question à poser avant de choisir entre marcher et prendre un taxi.",
+      "はやい tout seul : tôt ou rapide, le contexte tranche. しんかんせんははやいです, évidemment."
+     ],
+     "examples": [
+      {
+       "jp": "これは高いです",
+       "kana": "これはたかいです",
+       "romaji": "kore wa takai desu",
+       "fr": "C'est cher."
+      },
+      {
+       "jp": "新幹線は速いです",
+       "kana": "しんかんせんははやいです",
+       "romaji": "shinkansen wa hayai desu",
+       "fr": "Le shinkansen est rapide."
+      },
+      {
+       "jp": "駅は近いです",
+       "kana": "えきはちかいです",
+       "romaji": "eki wa chikai desu",
+       "fr": "La gare est proche."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "vocab:たかい",
+      "vocab:やすい",
+      "vocab:ちかい",
+      "vocab:とおい",
+      "vocab:はやい"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Chaud, froid — et le goût",
+     "body": [
+      "あつい (chaud) et さむい (froid) parlent de la météo — le small talk japonais par excellence, qu'on retrouvera à la leçon 24. きょうはあついです marche six mois par an.",
+      "いい (bien, bon) est le seul irrégulier de la famille : son passé est よかった — un avant-goût de la leçon 20. Pour l'instant, retiens いいです tel quel.",
+      "Enfin le plus rentable de tous : おいしいです — c'est délicieux — à dire au staff, qui ne s'en lasse jamais. C'est un adjectif en い comme les autres : tu peux déjà le poser devant un nom, おいしいラーメン."
+     ],
+     "examples": [
+      {
+       "jp": "今日は暑いです",
+       "kana": "きょうはあついです",
+       "romaji": "kyō wa atsui desu",
+       "fr": "Il fait chaud aujourd'hui."
+      },
+      {
+       "jp": "これはいいです",
+       "kana": "これはいいです",
+       "romaji": "kore wa ii desu",
+       "fr": "Celui-ci est bien."
+      },
+      {
+       "jp": "おいしいラーメンです",
+       "kana": "おいしいラーメンです",
+       "romaji": "oishii rāmen desu",
+       "fr": "C'est un ramen délicieux."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "vocab:あつい",
+      "vocab:さむい",
+      "vocab:いい",
+      "phrase:おいしいです"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Décrire les gens",
+     "body": [
+      "Pour parler des gens : おとこのひと (homme) et おんなのひと (femme) — littéralement « personne homme / personne femme ». Bien plus polis que おとこ ou おんな tout nus, qui sonnent brusques.",
+      "Tout se combine avec l'acquis : l'adjectif devant (おおきいおとこのひと), et います de la leçon 4 pour l'existence : おんなのひとがいます."
+     ],
+     "examples": [
+      {
+       "jp": "男の人がいます",
+       "kana": "おとこのひとがいます",
+       "romaji": "otoko no hito ga imasu",
+       "fr": "Il y a un homme."
+      },
+      {
+       "jp": "大きい男の人がいます",
+       "kana": "おおきいおとこのひとがいます",
+       "romaji": "ōkii otoko no hito ga imasu",
+       "fr": "Il y a un homme de grande taille."
+      },
+      {
+       "jp": "店員は女の人です",
+       "kana": "てんいんはおんなのひとです",
+       "romaji": "ten'in wa onna no hito desu",
+       "fr": "Le membre du staff est une femme."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "vocab:おとこのひと",
+      "vocab:おんなのひと"
+     ]
+    }
+   ],
+   "newCards": []
+  },
+  {
+   "id": "lecon-16-boutiques",
+   "numero": 16,
+   "title": "Faire les boutiques",
+   "fil": "Fouiner, comparer, essayer — et sortir poliment sans rien acheter.",
+   "steps": [
+    {
+     "kind": "expose",
+     "title": "Vouloir un objet : 〜がほしいです",
+     "body": [
+      "Pour dire qu'on veut un objet : [objet] + がほしいです. おみやげがほしいです — je voudrais un souvenir. C'est が, la particule des ressentis — la même que dans がすきです (leçon 12). Pour vouloir faire une action, ce sera 〜たいです, à la leçon 23.",
+      "Dans une boutique (みせ), on choisit : どれ = lequel, parmi plusieurs. どれがいいですか — lequel est bien ? — au staff, qui adorera conseiller.",
+      "Puis on affine : ほかのいろはありますか (une autre couleur ?), これとおなじものはありますか (le même que celui-ci ? — redoutable avec une photo sur le téléphone). Le stock du jour : ふく (vêtements) et おみやげ — l'institution japonaise du cadeau rapporté aux proches."
+     ],
+     "examples": [
+      {
+       "jp": "お土産が欲しいです",
+       "kana": "おみやげがほしいです",
+       "romaji": "omiyage ga hoshii desu",
+       "fr": "Je voudrais un souvenir."
+      },
+      {
+       "jp": "服が欲しいです",
+       "kana": "ふくがほしいです",
+       "romaji": "fuku ga hoshii desu",
+       "fr": "Je voudrais des vêtements."
+      },
+      {
+       "jp": "どれがいいですか",
+       "kana": "どれがいいですか",
+       "romaji": "dore ga ii desu ka",
+       "fr": "Lequel est bien ?"
+      },
+      {
+       "jp": "他の色はありますか",
+       "kana": "ほかのいろはありますか",
+       "romaji": "hoka no iro wa arimasu ka",
+       "fr": "Vous l'avez dans une autre couleur ?"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "motif:〜がほしいです",
+      "vocab:みせ",
+      "vocab:どれ",
+      "vocab:ふく",
+      "vocab:おみやげ",
+      "phrase:ほかのいろはありますか",
+      "phrase:これとおなじものはありますか"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "La bonne taille, le bon prix",
+     "body": [
+      "もうすこしおおきいのはありますか — un peu plus grand, vous avez ? Le の remplace ici le nom déjà connu : « un plus grand », sous-entendu le vêtement dont on parle. C'est le の de la leçon 10 dans un nouvel emploi. Variante immédiate : もうすこしやすいの — un moins cher.",
+      "Pour dire « trop » : la base de l'adjectif (sans le い final) + すぎます. たかい → たかすぎます (trop cher), ちいさい → ちいさすぎます (trop petit).",
+      "Bon à savoir : les tailles japonaises taillent petit — un M japonais est un S européen. D'où l'utilité immédiate de ces deux questions."
+     ],
+     "examples": [
+      {
+       "jp": "もう少し大きいのはありますか",
+       "kana": "もうすこしおおきいのはありますか",
+       "romaji": "mō sukoshi ōkii no wa arimasu ka",
+       "fr": "Un peu plus grand, vous avez ?"
+      },
+      {
+       "jp": "高すぎます",
+       "kana": "たかすぎます",
+       "romaji": "takasugimasu",
+       "fr": "C'est trop cher."
+      },
+      {
+       "jp": "小さすぎます",
+       "kana": "ちいさすぎます",
+       "romaji": "chiisasugimasu",
+       "fr": "C'est trop petit."
+      },
+      {
+       "jp": "もう少し安いのはありますか",
+       "kana": "もうすこしやすいのはありますか",
+       "romaji": "mō sukoshi yasui no wa arimasu ka",
+       "fr": "Un peu moins cher, vous avez ?"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "phrase:もうすこしおおきいのはありますか",
+      "motif:〜すぎます"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "S'échapper avec élégance",
+     "body": [
+      "Le staff t'aborde dès l'entrée ? みているだけです — je regarde seulement. Poli, efficace : on te laissera tranquille.",
+      "Pour refuser net mais poli : けっこうです — non merci, ça ira. Un ton doux et un sourire évitent toute froideur. Et en sortant sans rien acheter : またきます — je reviendrai. Tout le monde sait que c'est peut-être faux, et tout le monde apprécie.",
+      "Si au contraire tu achètes beaucoup : めんぜいできますか — la détaxe est-elle possible ? Passeport obligatoire, minimum d'achat (~5000 ¥), dans les boutiques signalées « Tax-Free »."
+     ],
+     "examples": [
+      {
+       "jp": "見ているだけです",
+       "kana": "みているだけです",
+       "romaji": "mite iru dake desu",
+       "fr": "Je regarde seulement."
+      },
+      {
+       "jp": "結構です",
+       "kana": "けっこうです",
+       "romaji": "kekkō desu",
+       "fr": "Non merci (ferme mais poli)."
+      },
+      {
+       "jp": "免税できますか",
+       "kana": "めんぜいできますか",
+       "romaji": "menzei dekimasu ka",
+       "fr": "La détaxe est-elle possible ?"
+      },
+      {
+       "jp": "また来ます",
+       "kana": "またきます",
+       "romaji": "mata kimasu",
+       "fr": "Je reviendrai."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "phrase:みているだけです",
+      "phrase:けっこうです",
+      "phrase:めんぜいできますか",
+      "phrase:またきます"
+     ]
+    }
+   ],
+   "newCards": []
+  },
+  {
+   "id": "lecon-17-permission",
+   "numero": 17,
+   "title": "Demander la permission",
+   "fil": "Photos, cabines d'essayage, toilettes : au Japon on demande avant, toujours.",
+   "steps": [
+    {
+     "kind": "expose",
+     "title": "Demander avant d'agir — 〜てもいいですか",
+     "body": [
+      "Photographier quelqu'un, essayer un vêtement, entrer quelque part : au Japon, on demande d'abord. Le motif : verbe en forme て + もいいですか, littéralement « même si je fais …, c'est bien ? ». Tu connais déjà cette forme て : c'est celle de あたためてください (leçon 13). Ici elle devient productive — c'est toi qui fabriques la demande.",
+      "La forme て s'obtient à partir du verbe : とります → とって, みます → みて, かります → かりて, します → して. Pas besoin de maîtriser toutes les règles tout de suite : les phrases de cette leçon te donnent des blocs prêts à l'emploi, la mécanique se déposera d'elle-même.",
+      "Les réponses à attendre : どうぞ (« je vous en prie, allez-y »), souvent avec un geste. Le refus, lui, est rarement frontal : un すみません、ちょっと… gêné, la tête légèrement penchée, veut dire non. On n'insiste jamais."
+     ],
+     "examples": [
+      {
+       "jp": "写真を撮ってもいいですか",
+       "kana": "しゃしんをとってもいいですか",
+       "romaji": "shashin o totte mo ii desu ka",
+       "fr": "Je peux prendre une photo ?"
+      },
+      {
+       "jp": "見てもいいですか",
+       "kana": "みてもいいですか",
+       "romaji": "mite mo ii desu ka",
+       "fr": "Je peux regarder ?"
+      },
+      {
+       "jp": "はい、どうぞ",
+       "kana": "はい・どうぞ",
+       "romaji": "hai, dōzo",
+       "fr": "Oui, je vous en prie"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "motif:〜てもいいですか",
+      "phrase:しゃしんをとってもいいですか",
+      "vocab:カメラ",
+      "verbe:みます"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Temples, cabines, toilettes",
+     "body": [
+      "La photo d'abord : dans les じんじゃ (sanctuaires shintō, au torii rouge) et les おてら (temples bouddhistes), certaines salles interdisent le カメラ ; dans les びじゅつかん, c'est presque toujours non. しゃしんをとってもいいですか avant de dégainer — et systématiquement quand des personnes sont dans le cadre.",
+      "En boutique : しちゃくしてもいいですか pour la cabine d'essayage. On y retire ses chaussures, et un voile pour protéger le vêtement du maquillage est parfois fourni.",
+      "Dans un café ou un petit commerce : トイレをかりてもいいですか — littéralement « puis-je emprunter les toilettes ? ». C'est la formule consacrée, comme si on rendait les toilettes après usage."
+     ],
+     "examples": [
+      {
+       "jp": "神社の写真を撮ってもいいですか",
+       "kana": "じんじゃのしゃしんをとってもいいですか",
+       "romaji": "jinja no shashin o totte mo ii desu ka",
+       "fr": "Je peux prendre une photo du sanctuaire ?"
+      },
+      {
+       "jp": "試着してもいいですか",
+       "kana": "しちゃくしてもいいですか",
+       "romaji": "shichaku shite mo ii desu ka",
+       "fr": "Puis-je l'essayer ?"
+      },
+      {
+       "jp": "トイレを借りてもいいですか",
+       "kana": "トイレをかりてもいいですか",
+       "romaji": "toire o karite mo ii desu ka",
+       "fr": "Puis-je utiliser les toilettes ?"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "phrase:しちゃくしてもいいですか",
+      "phrase:トイレをかりてもいいですか",
+      "vocab:じんじゃ",
+      "vocab:おてら",
+      "vocab:びじゅつかん"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Franchir les seuils — しつれいします et おじゃまします",
+     "body": [
+      "Demander la permission, c'est aussi une manière d'entrer et de sortir. しつれいします — littéralement « je commets une impolitesse » — se dit en entrant dans une pièce ou un bureau, en partant avant les autres, en raccrochant le téléphone. C'est la permission implicite : je signale que je franchis un seuil.",
+      "En entrant chez quelqu'un, la formule dédiée est おじゃまします — « je vous dérange ». On la prononce sur le pas de la porte, au moment de retirer ses chaussures.",
+      "Ces deux formules n'attendent aucune réponse particulière : ce sont des signaux de respect, pas de vraies questions. Les dire au bon moment fait toute la différence."
+     ],
+     "examples": [
+      {
+       "jp": "失礼します",
+       "kana": "しつれいします",
+       "romaji": "shitsurei shimasu",
+       "fr": "Pardon (j'entre / je pars)"
+      },
+      {
+       "jp": "お邪魔します",
+       "kana": "おじゃまします",
+       "romaji": "ojama shimasu",
+       "fr": "Pardon de vous déranger (en entrant chez quelqu'un)"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "phrase:しつれいします",
+      "phrase:おじゃまします"
+     ]
+    }
+   ],
+   "newCards": []
+  },
+  {
+   "id": "lecon-18-service",
+   "numero": 18,
+   "title": "Demander un service",
+   "fil": "Faire écrire, photographier, guider : obtenir de l'aide d'un inconnu avec le sourire.",
+   "steps": [
+    {
+     "kind": "expose",
+     "title": "Recevoir une action — 〜てもらえますか",
+     "body": [
+      "もらいます veut dire « recevoir ». Posé sur la forme て d'un autre verbe, il donne le motif 〜てもらえますか : littéralement « puis-je recevoir que vous fassiez … ? », c'est-à-dire « pourriez-vous … ? ». La demande de service polie et passe-partout du voyageur.",
+      "Compare avec la leçon 17 : même forme て, deux directions opposées. 〜てもいいですか = permission — c'est MOI qui vais agir. 〜てもらえますか = service — c'est L'AUTRE qui agit pour moi. La paire des photos le montre parfaitement.",
+      "Un すみません d'ouverture adoucit toujours la demande — on aborde, puis on demande."
+     ],
+     "examples": [
+      {
+       "jp": "写真を撮ってもいいですか",
+       "kana": "しゃしんをとってもいいですか",
+       "romaji": "shashin o totte mo ii desu ka",
+       "fr": "Je peux prendre une photo ? (c'est moi qui photographie)"
+      },
+      {
+       "jp": "写真を撮ってもらえますか",
+       "kana": "しゃしんをとってもらえますか",
+       "romaji": "shashin o totte moraemasu ka",
+       "fr": "Pouvez-vous nous prendre en photo ? (c'est vous qui photographiez)"
+      },
+      {
+       "jp": "書いてもらえますか",
+       "kana": "かいてもらえますか",
+       "romaji": "kaite moraemasu ka",
+       "fr": "Pouvez-vous l'écrire ?"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "motif:〜てもらえますか",
+      "verbe:もらいます",
+      "phrase:かいてもらえますか",
+      "phrase:しゃしんをとってもらえますか"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Les services du voyageur",
+     "body": [
+      "かいてもらえますか — faire écrire un nom de lieu, un prix, une adresse : l'écrit lève toutes les ambiguïtés de l'oreille. Tends un papier ou ton téléphone avec la demande.",
+      "しゃしんをとってもらえますか en tendant le カメラ marche partout devant les monuments. Et quand l'explication d'un chemin ne suffit pas : つれていってもらえますか — « pouvez-vous m'y emmener ? ». Souvent inutile de le demander : beaucoup de gens t'accompagnent spontanément.",
+      "En boutique, プレゼントようにつつんでもらえますか obtient un paquet cadeau — service quasi systématique et magnifique, n'hésite jamais. Et pour tout le reste : ききます, « demander ». Oser poser ses questions est la compétence numéro un du voyageur."
+     ],
+     "examples": [
+      {
+       "jp": "駅の名前を書いてもらえますか",
+       "kana": "えきのなまえをかいてもらえますか",
+       "romaji": "eki no namae o kaite moraemasu ka",
+       "fr": "Pouvez-vous écrire le nom de la gare ?"
+      },
+      {
+       "jp": "美術館に連れて行ってもらえますか",
+       "kana": "びじゅつかんにつれていってもらえますか",
+       "romaji": "bijutsukan ni tsurete itte moraemasu ka",
+       "fr": "Pouvez-vous m'emmener au musée ?"
+      },
+      {
+       "jp": "プレゼント用に包んでもらえますか",
+       "kana": "プレゼントようにつつんでもらえますか",
+       "romaji": "purezentoyō ni tsutsunde moraemasu ka",
+       "fr": "Pouvez-vous faire un paquet cadeau ?"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "phrase:つれていってもらえますか",
+      "phrase:プレゼントようにつつんでもらえますか",
+      "verbe:ききます"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Après le service — remercier et répondre",
+     "body": [
+      "Quand quelqu'un t'a vraiment aidé, たすかりました — « vous m'avez sauvé » — est plus chaleureux qu'un simple merci. C'est une formule figée au passé (la mécanique du passé arrive leçon 20) : retiens-la telle quelle, elle se combine très bien avec ありがとうございます.",
+      "Dans l'autre sens : どういたしまして (« de rien ») existe et se comprend partout, mais s'entend peu dans la vraie vie. La réponse naturelle est いえいえ + sourire — « mais non, ce n'est rien ». Si on TE remercie, réponds pareil."
+     ],
+     "examples": [
+      {
+       "jp": "ありがとうございます。助かりました",
+       "kana": "ありがとうございます・たすかりました",
+       "romaji": "arigatō gozaimasu, tasukarimashita",
+       "fr": "Merci, vous m'avez vraiment aidé"
+      },
+      {
+       "jp": "いえいえ",
+       "kana": "いえいえ",
+       "romaji": "ie ie",
+       "fr": "Mais non, ce n'est rien"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "phrase:たすかりました",
+      "phrase:どういたしまして"
+     ]
+    }
+   ],
+   "newCards": []
+  },
+  {
+   "id": "lecon-19-hotel",
+   "numero": 19,
+   "title": "À l'hôtel",
+   "fil": "Du check-in au taxi du départ : tout gérer à la réception.",
+   "steps": [
+    {
+     "kind": "expose",
+     "title": "L'état qui dure — 〜ています",
+     "body": [
+      "Troisième emploi de la forme て, après てください, てもいいですか et てもらえますか : suivie de います, elle exprime un état qui dure. よやくしています = « j'ai réservé, et ma réservation tient toujours ». Ce n'est pas le « -ing » scolaire : personne n'est en train de réserver quoi que ce soit.",
+      "Même logique dans りょこうできています : « je suis venu en voyage — et j'y suis encore ». Le japonais voit ces situations comme des états présents, résultats d'une action passée qui compte toujours.",
+      "Au comptoir, l'enchaînement type : チェックインをおねがいします, puis ton nom + です, puis よやくしています. Trois blocs que tu possèdes déjà."
+     ],
+     "examples": [
+      {
+       "jp": "チェックインをお願いします",
+       "kana": "チェックインをおねがいします",
+       "romaji": "chekkuin o onegai shimasu",
+       "fr": "Le check-in, s'il vous plaît"
+      },
+      {
+       "jp": "予約しています",
+       "kana": "よやくしています",
+       "romaji": "yoyaku shite imasu",
+       "fr": "J'ai une réservation"
+      },
+      {
+       "jp": "旅行で来ています",
+       "kana": "りょこうできています",
+       "romaji": "ryokō de kite imasu",
+       "fr": "Je suis ici en voyage"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "phrase:チェックインをおねがいします",
+      "phrase:よやくしています",
+      "phrase:りょこうできています"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Le guichet de la réception",
+     "body": [
+      "Les bagages d'abord : にもつをあずかってもらえますか — la leçon 18 en action. Demande standard avant le check-in ou après le check-out, toujours acceptée.",
+      "Puis les horaires : ta question 〜はなんじですか (leçons 9 et 14) ouvre toutes les portes — チェックアウト, あさごはん, おふろ. Pour le bain, la question se pose avec から : おふろはなんじからですか, « à partir de quelle heure ? ». En ryokan, le grand bain a des horaires, parfois alternés hommes/femmes.",
+      "Le wifi enfin : ワイファイのパスワードはなんですか — la particule の en chaîne (leçon 10) : le mot de passe DU wifi."
+     ],
+     "examples": [
+      {
+       "jp": "荷物を預かってもらえますか",
+       "kana": "にもつをあずかってもらえますか",
+       "romaji": "nimotsu o azukatte moraemasu ka",
+       "fr": "Pouvez-vous garder mes bagages ?"
+      },
+      {
+       "jp": "朝ごはんは何時ですか",
+       "kana": "あさごはんはなんじですか",
+       "romaji": "asagohan wa nanji desu ka",
+       "fr": "Le petit-déjeuner est à quelle heure ?"
+      },
+      {
+       "jp": "お風呂は何時からですか",
+       "kana": "おふろはなんじからですか",
+       "romaji": "ofuro wa nanji kara desu ka",
+       "fr": "Le bain ouvre à quelle heure ?"
+      },
+      {
+       "jp": "ワイファイのパスワードは何ですか",
+       "kana": "ワイファイのパスワードはなんですか",
+       "romaji": "waifai no pasuwādo wa nan desu ka",
+       "fr": "Quel est le mot de passe wifi ?"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "phrase:にもつをあずかってもらえますか",
+      "vocab:にもつ",
+      "phrase:チェックアウトはなんじですか",
+      "phrase:あさごはんはなんじですか",
+      "phrase:おふろはなんじからですか",
+      "phrase:ワイファイのパスワードはなんですか"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "La chambre et le départ",
+     "body": [
+      "タオルをもういちまいもらえますか : もう + いちまい = « une de plus », avec le compteur des objets plats (leçon 8). Pour n'importe quel autre objet, le passe-partout : もうひとつ.",
+      "La かぎ se laisse souvent à la réception quand on sort. Le じゅうでんき oublié à la maison : la réception en prête presque toujours — じゅうでんきはありますか suffit. Et ねます pour clore la journée : bien dormir fait partie du voyage.",
+      "Au départ, dernier service : タクシーをよんでもらえますか — encore la leçon 18, jusqu'au bout du séjour."
+     ],
+     "examples": [
+      {
+       "jp": "タオルをもう一枚もらえますか",
+       "kana": "タオルをもういちまいもらえますか",
+       "romaji": "taoru o mō ichimai moraemasu ka",
+       "fr": "Une serviette de plus, s'il vous plaît"
+      },
+      {
+       "jp": "充電器はありますか",
+       "kana": "じゅうでんきはありますか",
+       "romaji": "jūdenki wa arimasu ka",
+       "fr": "Avez-vous un chargeur ?"
+      },
+      {
+       "jp": "タクシーを呼んでもらえますか",
+       "kana": "タクシーをよんでもらえますか",
+       "romaji": "takushī o yonde moraemasu ka",
+       "fr": "Pouvez-vous appeler un taxi ?"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "phrase:タオルをもういちまいもらえますか",
+      "vocab:かぎ",
+      "vocab:じゅうでんき",
+      "verbe:ねます",
+      "phrase:タクシーをよんでもらえますか"
+     ]
+    }
+   ],
+   "newCards": []
+  },
+  {
+   "id": "lecon-20-passe",
+   "numero": 20,
+   "title": "Raconter au passé",
+   "fil": "Dire ce qui s'est passé — surtout quand on a perdu ou oublié quelque chose.",
+   "steps": [
+    {
+     "kind": "expose",
+     "title": "Trois formes, et tout se raconte",
+     "body": [
+      "La conjugaison polie tient en trois formes : たべます (présent et futur), たべません (négatif, leçon 11), たべました (passé). Tout verbe appris depuis la leçon 5 passe au passé d'un seul suffixe : いきます → いきました, みます → みました, かいます → かいました. Aucune exception.",
+      "Les adjectifs en い (leçon 15) ont leur propre passé : le い final devient かったです. たのしい → たのしかったです, おいしい → おいしかったです. L'irrégulier いい donne よかったです — « c'était bien ! », déjà entrevu.",
+      "De quoi raconter sa journée : びっくりしました — « ça m'a surpris ! » — ponctue n'importe quelle anecdote."
+     ],
+     "examples": [
+      {
+       "jp": "美術館に行きました",
+       "kana": "びじゅつかんにいきました",
+       "romaji": "bijutsukan ni ikimashita",
+       "fr": "Je suis allé au musée"
+      },
+      {
+       "jp": "楽しかったです",
+       "kana": "たのしかったです",
+       "romaji": "tanoshikatta desu",
+       "fr": "C'était agréable, je me suis bien amusé"
+      },
+      {
+       "jp": "ラーメンを食べました。おいしかったです",
+       "kana": "ラーメンをたべました・おいしかったです",
+       "romaji": "rāmen o tabemashita, oishikatta desu",
+       "fr": "J'ai mangé un ramen — c'était délicieux"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "motif:〜ます・〜ません・〜ました",
+      "phrase:たのしかったです",
+      "phrase:びっくりしました"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Déclarer un pépin",
+     "body": [
+      "Le passé sert d'abord à déclarer ce qui est arrivé : わすれました (j'ai oublié), なくしました (j'ai perdu), みちにまよいました (je me suis perdu en chemin).",
+      "かぎをへやにわすれました : note le に — c'est le lieu où la chose est restée. Le même schéma marche partout : objet + を + lieu + に + わすれました.",
+      "En cas de perte sérieuse, direction le こうばん, le poste de police de quartier : on y traite les objets perdus avec un sérieux impressionnant — la plupart des objets reviennent à leur propriétaire."
+     ],
+     "examples": [
+      {
+       "jp": "鍵を部屋に忘れました",
+       "kana": "かぎをへやにわすれました",
+       "romaji": "kagi o heya ni wasuremashita",
+       "fr": "J'ai oublié la clé dans la chambre"
+      },
+      {
+       "jp": "パスポートをなくしました",
+       "kana": "パスポートをなくしました",
+       "romaji": "pasupōto o nakushimashita",
+       "fr": "J'ai perdu mon passeport"
+      },
+      {
+       "jp": "道に迷いました",
+       "kana": "みちにまよいました",
+       "romaji": "michi ni mayoimashita",
+       "fr": "Je me suis perdu"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "phrase:かぎをへやにわすれました",
+      "phrase:パスポートをなくしました",
+      "phrase:みちにまよいました"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Les objets à ne pas perdre",
+     "body": [
+      "Le quatuor à surveiller : le パスポート (obligatoire sur soi en tant qu'étranger), le けいたい, la かさ — l'oublié universel des trains et des porte-parapluies — et le ちず quand on voyage à l'ancienne.",
+      "Chacun se branche directement sur les verbes du pépin : objet + を + なくしました ou わすれました. Et le passé raconte aussi les bonnes nouvelles : ちずをもらいました — on m'a donné un plan à l'office du tourisme."
+     ],
+     "examples": [
+      {
+       "jp": "携帯をなくしました",
+       "kana": "けいたいをなくしました",
+       "romaji": "keitai o nakushimashita",
+       "fr": "J'ai perdu mon téléphone"
+      },
+      {
+       "jp": "傘を電車に忘れました",
+       "kana": "かさをでんしゃにわすれました",
+       "romaji": "kasa o densha ni wasuremashita",
+       "fr": "J'ai oublié mon parapluie dans le train"
+      },
+      {
+       "jp": "地図をもらいました",
+       "kana": "ちずをもらいました",
+       "romaji": "chizu o moraimashita",
+       "fr": "J'ai reçu un plan"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "vocab:パスポート",
+      "vocab:けいたい",
+      "vocab:かさ",
+      "vocab:ちず"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Situer un souvenir, clore un séjour",
+     "body": [
+      "Pour ancrer un souvenir dans le temps : 〜とき, « au moment où ». にほんにきたとき — quand je suis venu au Japon. Devant とき, le verbe prend sa forme neutre passée (きた, pas きました) : retiens le bloc tel quel, la mécanique des formes neutres viendra plus tard.",
+      "Et pour clore un séjour : おせわになりました — « merci pour tout », en quittant un ryokan ou un hôte. La formule est au passé précisément parce que le séjour s'achève : elle remercie toute la prise en charge d'un coup. Dite avec une inclinaison du buste, elle touche toujours."
+     ],
+     "examples": [
+      {
+       "jp": "日本に来たとき、びっくりしました",
+       "kana": "にほんにきたとき・びっくりしました",
+       "romaji": "nihon ni kita toki, bikkuri shimashita",
+       "fr": "Quand je suis arrivé au Japon, ça m'a surpris"
+      },
+      {
+       "jp": "お世話になりました",
+       "kana": "おせわになりました",
+       "romaji": "osewa ni narimashita",
+       "fr": "Merci pour tout (en partant)"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "motif:〜とき",
+      "phrase:おせわになりました"
+     ]
+    }
+   ],
+   "newCards": []
+  },
+  {
+   "id": "lecon-21-chemin",
+   "numero": 21,
+   "title": "Demander son chemin",
+   "fil": "Se rendre n'importe où : demander comment on y va, en quoi, et jusqu'où.",
+   "newCards": [],
+   "steps": [
+    {
+     "kind": "expose",
+     "title": "Comment y va-t-on ? — le moyen avec で",
+     "body": [
+      "Pour aller quelque part, une seule question suffit : どうやっていきますか — « comment y va-t-on ? ». La réponse tient en un mot et une particule : でんしゃで — « en train ». Cette particule で marque le moyen : ce qu'on utilise pour faire l'action.",
+      "Elle s'accroche à tous les transports que tu connais déjà : でんしゃで, ちかてつで, バスで, タクシーで, しんかんせんで. Un cas à part : « à pied » ne se dit pas avec で mais avec le verbe — あるいて, la forme en て de あるきます.",
+      "Avant de partir, jauge la distance : あるいていけますか — « on peut y aller à pied ? » — et どのくらいかかりますか — « ça prend combien de temps ? ». La réponse recycle tes nombres : ごふんぐらい — « environ cinq minutes » (ぐらい = environ)."
+     ],
+     "examples": [
+      {
+       "jp": "新宿にどうやって行きますか",
+       "kana": "しんじゅくにどうやっていきますか",
+       "romaji": "shinjuku ni dōyatte ikimasu ka",
+       "fr": "Comment va-t-on à Shinjuku ?"
+      },
+      {
+       "jp": "電車で行きます",
+       "kana": "でんしゃでいきます",
+       "romaji": "densha de ikimasu",
+       "fr": "On y va en train."
+      },
+      {
+       "jp": "歩いて行けますか",
+       "kana": "あるいていけますか",
+       "romaji": "aruite ikemasu ka",
+       "fr": "On peut y aller à pied ?"
+      },
+      {
+       "jp": "どのくらいかかりますか",
+       "kana": "どのくらいかかりますか",
+       "romaji": "dono kurai kakarimasu ka",
+       "fr": "Ça prend combien de temps ?"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "vocab:どうやって",
+      "part:で",
+      "phrase:あるいていけますか",
+      "phrase:どのくらいかかりますか"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "から et まで — les bornes du trajet",
+     "body": [
+      "から marque le point de départ, まで le point d'arrivée : とうきょうからきょうとまで — de Tōkyō à Kyōto. Les deux s'emploient ensemble ou séparément, pour l'espace comme pour le temps : なんじからなんじまでですか, déjà utile pour tous les horaires d'ouverture.",
+      "En taxi, pas besoin de verbe : la destination + までおねがいします, et c'est réglé. えきまでおねがいします — « à la gare, s'il vous plaît ». Le chauffeur n'attend rien de plus.",
+      "Pour tout ce qui est proche, le motif ちかくに〜はありますか — « y a-t-il … près d'ici ? » — marche pour le konbini comme pour la pharmacie ou l'ATM. Tu l'as déjà construit avec あります (leçon 4) : il devient ici ton radar de quartier."
+     ],
+     "examples": [
+      {
+       "jp": "東京から京都まで新幹線で行きます",
+       "kana": "とうきょうからきょうとまでしんかんせんでいきます",
+       "romaji": "tōkyō kara kyōto made shinkansen de ikimasu",
+       "fr": "De Tōkyō à Kyōto, on y va en shinkansen."
+      },
+      {
+       "jp": "駅までお願いします",
+       "kana": "えきまでおねがいします",
+       "romaji": "eki made onegai shimasu",
+       "fr": "Jusqu'à la gare, s'il vous plaît. (en taxi)"
+      },
+      {
+       "jp": "何時から何時までですか",
+       "kana": "なんじからなんじまでですか",
+       "romaji": "nanji kara nanji made desu ka",
+       "fr": "De quelle heure à quelle heure ?"
+      },
+      {
+       "jp": "近くにコンビニはありますか",
+       "kana": "ちかくにコンビニはありますか",
+       "romaji": "chikaku ni konbini wa arimasu ka",
+       "fr": "Y a-t-il un konbini près d'ici ?"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "motif:〜から〜まで",
+      "motif:〜までおねがいします",
+      "phrase:ちかくにコンビニはありますか"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Comprendre la réponse",
+     "body": [
+      "On t'a répondu — reste à comprendre. Trois mots portent toute réponse d'itinéraire : みぎ (droite), ひだり (gauche), まっすぐ (tout droit). Et deux repères qui reviennent sans cesse : しんごう (le feu tricolore) et こうさてん (le carrefour).",
+      "Dans les gares et le métro, tout se joue aux いりぐち (entrées) et でぐち (sorties). Les sorties sont numérotées : にばんでぐち, la sortie n° 2 — viser le bon numéro change tout dans une grande gare.",
+      "En dernier recours, la carte du téléphone tendue : ここはどこですか — « où sommes-nous ? ». Marche à tous les coups — et il n'est pas rare qu'on t'accompagne carrément jusqu'au but."
+     ],
+     "examples": [
+      {
+       "jp": "次の信号を右です",
+       "kana": "つぎのしんごうをみぎです",
+       "romaji": "tsugi no shingō o migi desu",
+       "fr": "Au prochain feu, à droite."
+      },
+      {
+       "jp": "交差点までまっすぐです",
+       "kana": "こうさてんまでまっすぐです",
+       "romaji": "kōsaten made massugu desu",
+       "fr": "Tout droit jusqu'au carrefour."
+      },
+      {
+       "jp": "二番出口です",
+       "kana": "にばんでぐちです",
+       "romaji": "niban deguchi desu",
+       "fr": "C'est la sortie n° 2."
+      },
+      {
+       "jp": "ここはどこですか",
+       "kana": "ここはどこですか",
+       "romaji": "koko wa doko desu ka",
+       "fr": "Où sommes-nous ?"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "phrase:みぎ・ひだり・まっすぐ",
+      "vocab:しんごう",
+      "vocab:こうさてん",
+      "vocab:いりぐち",
+      "vocab:でぐち",
+      "phrase:ちかてつのいりぐちはどこですか",
+      "phrase:ここはどこですか"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lecon-22-urgences",
+   "numero": 22,
+   "title": "Urgences et santé",
+   "fil": "Les phrases qu'on espère ne jamais dire : à l'aide, une ambulance, où est l'hôpital.",
+   "newCards": [],
+   "steps": [
+    {
+     "kind": "expose",
+     "title": "Dire où on a mal — 〜がいたいです",
+     "body": [
+      "Pour dire où on a mal : la partie du corps + がいたいです. La particule が introduit ce qu'on ressent — exactement comme dans 〜がすきです (leçon 12). おなかがいたいです — « j'ai mal au ventre ».",
+      "Change simplement la partie du corps : あたま (la tête), のど (la gorge), は (la dent — oui, homophone de la particule は : le contexte tranche toujours).",
+      "La fièvre a sa propre formule : ねつがあります — littéralement « il y a de la fièvre », ton あります de toujours. Pour les petits maux, direction le やっきょく : le pharmacien règle l'essentiel sans ordonnance. Pour du sérieux, びょういんはどこですか."
+     ],
+     "examples": [
+      {
+       "jp": "お腹が痛いです",
+       "kana": "おなかがいたいです",
+       "romaji": "onaka ga itai desu",
+       "fr": "J'ai mal au ventre."
+      },
+      {
+       "jp": "頭が痛いです",
+       "kana": "あたまがいたいです",
+       "romaji": "atama ga itai desu",
+       "fr": "J'ai mal à la tête."
+      },
+      {
+       "jp": "のどが痛いです",
+       "kana": "のどがいたいです",
+       "romaji": "nodo ga itai desu",
+       "fr": "J'ai mal à la gorge."
+      },
+      {
+       "jp": "熱があります",
+       "kana": "ねつがあります",
+       "romaji": "netsu ga arimasu",
+       "fr": "J'ai de la fièvre."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "phrase:おなかがいたいです",
+      "phrase:ねつがあります",
+      "vocab:やっきょく",
+      "phrase:くすりやはどこですか",
+      "phrase:びょういんはどこですか"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Les réflexes d'urgence",
+     "body": [
+      "たすけてください — « à l'aide ! » — est un appel fort : urgence réelle uniquement. Le 〜てください appris au konbini (leçon 13) devient vital ici : きゅうきゅうしゃをよんでください (une ambulance), けいさつをよんでください (la police).",
+      "Deux numéros à retenir : le 119 (ambulance et pompiers) et le 110 (police). Pour tout le reste — objet perdu, chemin, conseil — le こうばん, le petit poste de police de quartier, est le réflexe local : il y en a partout.",
+      "Et quand tu ne comprends pas ce qui t'arrive : どうして — « pourquoi ? ». どうしてですか se glisse partout où il te faut une explication."
+     ],
+     "examples": [
+      {
+       "jp": "助けてください",
+       "kana": "たすけてください",
+       "romaji": "tasukete kudasai",
+       "fr": "Aidez-moi !"
+      },
+      {
+       "jp": "救急車を呼んでください",
+       "kana": "きゅうきゅうしゃをよんでください",
+       "romaji": "kyūkyūsha o yonde kudasai",
+       "fr": "Appelez une ambulance !"
+      },
+      {
+       "jp": "交番はどこですか",
+       "kana": "こうばんはどこですか",
+       "romaji": "kōban wa doko desu ka",
+       "fr": "Où est le poste de police ?"
+      },
+      {
+       "jp": "どうしてですか",
+       "kana": "どうしてですか",
+       "romaji": "dōshite desu ka",
+       "fr": "Pourquoi ?"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "phrase:たすけてください",
+      "phrase:きゅうきゅうしゃをよんでください",
+      "phrase:けいさつをよんでください",
+      "vocab:こうばん",
+      "vocab:どうして"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lecon-23-envies-projets",
+   "numero": 23,
+   "title": "Envies et projets",
+   "fil": "Dire ce qu'on veut faire, ce qu'on prévoit, et dans quel ordre.",
+   "newCards": [],
+   "steps": [
+    {
+     "kind": "expose",
+     "title": "Vouloir faire — 〜たいです",
+     "body": [
+      "Envie de faire quelque chose ? Prends la forme en ます, retire ます, ajoute たいです : いきます → いきたいです (je veux aller), たべます → たべたいです (je veux manger). Cette base verbale te servira encore — c'est le cœur de la leçon.",
+      "Le combo du voyageur : lieu + にいきたいです. きょうとにいきたいです — et te voilà en route. Petite subtilité : ce qu'on a envie de manger ou de voir se marque souvent avec が — ラーメンがたべたいです.",
+      "Pour la curiosité — goûter, essayer, tenter — la forme en て (leçon 13) + みたいです : たべてみたいです, « j'aimerais goûter ». C'est l'envie d'expérience, très naturelle en voyage.",
+      "Et pour ne pas partir seul : と = « avec ». ともだちと — avec un ami. ともだちときょうとにいきたいです."
+     ],
+     "examples": [
+      {
+       "jp": "京都に行きたいです",
+       "kana": "きょうとにいきたいです",
+       "romaji": "kyōto ni ikitai desu",
+       "fr": "Je veux aller à Kyōto."
+      },
+      {
+       "jp": "ラーメンが食べたいです",
+       "kana": "ラーメンがたべたいです",
+       "romaji": "rāmen ga tabetai desu",
+       "fr": "J'ai envie de manger des ramen."
+      },
+      {
+       "jp": "お寿司を食べてみたいです",
+       "kana": "おすしをたべてみたいです",
+       "romaji": "o-sushi o tabete mitai desu",
+       "fr": "Je voudrais goûter les sushis."
+      },
+      {
+       "jp": "友達と京都に行きたいです",
+       "kana": "ともだちときょうとにいきたいです",
+       "romaji": "tomodachi to kyōto ni ikitai desu",
+       "fr": "Je veux aller à Kyōto avec un ami."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "motif:〜たいです",
+      "motif:〜にいきたいです",
+      "motif:〜てみたいです",
+      "part:と"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Annoncer ses plans — つもり et よてい",
+     "body": [
+      "Pour annoncer un projet, deux motifs qui suivent le verbe à la forme neutre — la « forme du dictionnaire » que donnent les notes de tes verbes : いきます → いく, かえります → かえる, たべます → たべる.",
+      "〜つもりです = l'intention (c'est décidé dans ma tête) : きょうとにいくつもりです. 〜よていです = le plan arrêté (billet acheté, heure fixée) : さんじにかえるよていです. Plus le plan est ferme, plus よてい est juste.",
+      "Pour situer un projet dans le temps, deux réponses toutes faites : もうすぐ (bientôt, ça arrive) et まだです (pas encore). On te demande きょうとにいきましたか — le passé de la leçon 20 — réponds まだです : « pas encore », la porte reste ouverte."
+     ],
+     "examples": [
+      {
+       "jp": "明日、京都に行くつもりです",
+       "kana": "あしたきょうとにいくつもりです",
+       "romaji": "ashita, kyōto ni iku tsumori desu",
+       "fr": "Demain, j'ai l'intention d'aller à Kyōto."
+      },
+      {
+       "jp": "三時に帰る予定です",
+       "kana": "さんじにかえるよていです",
+       "romaji": "sanji ni kaeru yotei desu",
+       "fr": "Il est prévu que je rentre à trois heures."
+      },
+      {
+       "jp": "京都に行きましたか？まだです",
+       "kana": "きょうとにいきましたか？まだです",
+       "romaji": "kyōto ni ikimashita ka? — mada desu",
+       "fr": "Êtes-vous allé à Kyōto ? — Pas encore."
+      },
+      {
+       "jp": "もうすぐです",
+       "kana": "もうすぐです",
+       "romaji": "mō sugu desu",
+       "fr": "C'est pour bientôt."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "motif:〜つもりです",
+      "motif:〜よていです",
+      "phrase:もうすぐ",
+      "phrase:まだです"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Mettre en ordre — avant, après, pendant",
+     "body": [
+      "〜まえに = « avant de » : verbe neutre + まえに. Tu connais déjà まえ, « devant » — le même mot situe dans l'espace et dans le temps. かえるまえに — avant de rentrer.",
+      "〜てから = « après avoir » : forme en て + から. たべてからいきます — je pars après avoir mangé. (Ce から-là suit une forme en て ; celui du trajet, leçon 21, suit un lieu ou une heure.)",
+      "〜ながら = « tout en » : base verbale (sans ます) + ながら. あるきながらたべます — manger en marchant… précisément ce qui se fait peu au Japon : on s'arrête, on mange, puis on repart. Ce motif sert surtout à comprendre — ou à s'excuser avec humour."
+     ],
+     "examples": [
+      {
+       "jp": "帰る前に、お土産を買います",
+       "kana": "かえるまえにおみやげをかいます",
+       "romaji": "kaeru mae ni, omiyage o kaimasu",
+       "fr": "Avant de rentrer, j'achète des souvenirs."
+      },
+      {
+       "jp": "食べてから行きます",
+       "kana": "たべてからいきます",
+       "romaji": "tabete kara ikimasu",
+       "fr": "J'irai après avoir mangé."
+      },
+      {
+       "jp": "歩きながら食べます",
+       "kana": "あるきながらたべます",
+       "romaji": "aruki nagara tabemasu",
+       "fr": "Manger tout en marchant. (mal vu au Japon !)"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "motif:〜まえに",
+      "motif:〜てから",
+      "motif:〜ながら"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lecon-24-meteo-smalltalk",
+   "numero": 24,
+   "title": "La météo et le small talk",
+   "fil": "Lancer la conversation avec le temps qu'il fait — ça marche partout, tout le temps.",
+   "newCards": [],
+   "steps": [
+    {
+     "kind": "expose",
+     "title": "ね, le liant social",
+     "body": [
+      "ね en fin de phrase ne demande rien : il cherche l'assentiment, comme notre « hein ? » ou « n'est-ce pas ? ». いいてんきですね — « il fait beau, hein ! ». La seule bonne réponse : sourire et renvoyer un ね.",
+      "C'est le liant social du japonais : là où か ouvre une vraie question, ね crée la connivence. とてもきれいですね devant un temple, un jardin, un plat — et la conversation est lancée.",
+      "Pour abonder, も = « aussi » : わたしも — moi aussi. も prend la place de は ou が : わたしもすきです — moi aussi, j'aime ça."
+     ],
+     "examples": [
+      {
+       "jp": "いい天気ですね",
+       "kana": "いいてんきですね",
+       "romaji": "ii tenki desu ne",
+       "fr": "Il fait beau, n'est-ce pas ?"
+      },
+      {
+       "jp": "とてもきれいですね",
+       "kana": "とてもきれいですね",
+       "romaji": "totemo kirei desu ne",
+       "fr": "C'est très beau, n'est-ce pas ?"
+      },
+      {
+       "jp": "私も好きです",
+       "kana": "わたしもすきです",
+       "romaji": "watashi mo suki desu",
+       "fr": "Moi aussi, j'aime ça."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "vocab:てんき",
+      "phrase:とてもきれいですね",
+      "part:も"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Parler du temps qu'il fait",
+     "body": [
+      "Le vocabulaire du ciel : てんき (le temps qu'il fait), あめ (la pluie), はれ (le beau temps), ゆき (la neige), かぜ (le vent — homophone du « rhume » : かぜをひきました veut dire « j'ai attrapé froid »).",
+      "L'hypothèse polie : 〜かもしれません — « il se peut que ». Après un nom, tel quel : あしたはあめかもしれません — demain, il pleuvra peut-être. Parfait pour méditer devant la fenêtre de l'hôtel.",
+      "La condition : 〜たら. あめがふったら — « s'il pleut » (ふります : c'est la pluie qui « tombe »). あめがふったら、バスでいきます — la phrase météo complète, avec le で de la leçon 21."
+     ],
+     "examples": [
+      {
+       "jp": "明日は雨かもしれません",
+       "kana": "あしたはあめかもしれません",
+       "romaji": "ashita wa ame kamo shiremasen",
+       "fr": "Demain, il pleuvra peut-être."
+      },
+      {
+       "jp": "雨が降ったら、バスで行きます",
+       "kana": "あめがふったらバスでいきます",
+       "romaji": "ame ga futtara, basu de ikimasu",
+       "fr": "S'il pleut, j'irai en bus."
+      },
+      {
+       "jp": "今日は寒いですね",
+       "kana": "きょうはさむいですね",
+       "romaji": "kyō wa samui desu ne",
+       "fr": "Il fait froid aujourd'hui, hein !"
+      },
+      {
+       "jp": "雪ですね",
+       "kana": "ゆきですね",
+       "romaji": "yuki desu ne",
+       "fr": "Il neige, dites donc !"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "vocab:あめ",
+      "vocab:はれ",
+      "vocab:ゆき",
+      "vocab:かぜ",
+      "motif:〜かもしれません",
+      "motif:〜たら"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Les quatre saisons",
+     "body": [
+      "はる, le printemps : les sakura, et le はなみ — pique-niquer sous les cerisiers dans les こうえん. Tout le pays s'y presse, réserve tôt.",
+      "なつ, l'été chaud et humide des matsuri (fêtes) et des feux d'artifice ; あき, l'automne du こうよう — les érables rouges, l'autre grande saison touristique ; ふゆ, l'hiver de la neige et des onsen fumants.",
+      "Les saisons sont LE sujet de conversation national : combine-les avec ce que tu sais déjà — はるがすきです, なつはあついですね — et tu tiens un small talk inépuisable."
+     ],
+     "examples": [
+      {
+       "jp": "春が好きです",
+       "kana": "はるがすきです",
+       "romaji": "haru ga suki desu",
+       "fr": "J'aime le printemps."
+      },
+      {
+       "jp": "春は公園がきれいです",
+       "kana": "はるはこうえんがきれいです",
+       "romaji": "haru wa kōen ga kirei desu",
+       "fr": "Au printemps, les parcs sont magnifiques."
+      },
+      {
+       "jp": "夏は暑いです",
+       "kana": "なつはあついです",
+       "romaji": "natsu wa atsui desu",
+       "fr": "L'été, il fait chaud."
+      },
+      {
+       "jp": "秋に日本に来たいです",
+       "kana": "あきににほんにきたいです",
+       "romaji": "aki ni nihon ni kitai desu",
+       "fr": "Je veux venir au Japon en automne."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "vocab:はる",
+      "vocab:なつ",
+      "vocab:あき",
+      "vocab:ふゆ",
+      "vocab:こうえん"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lecon-25-avis",
+   "numero": 25,
+   "title": "Donner son avis",
+   "fil": "Penser tout haut : donner un avis en douceur, réagir à celui des autres, et le justifier.",
+   "steps": [
+    {
+     "kind": "expose",
+     "title": "Adoucir son avis : 〜とおもいます",
+     "body": [
+      "En français, « c'est bon » et « je trouve ça bon » ne pèsent pas pareil. En japonais non plus : おいしいです affirme, おいしいとおもいます propose. Le motif 〜とおもいます (« je pense que… ») adoucit n'importe quelle affirmation — et les Japonais y recourent sans cesse, justement pour ne pas imposer leur avis.",
+      "La recette : ce qu'on pense en forme neutre, puis とおもいます. Pour un adjectif en い, la forme neutre est l'adjectif tout nu, sans です : たかい → たかいとおもいます. Pour un verbe, c'est la forme du dictionnaire que donnent les notes de tes cartes : いきます → いく → いくとおもいます (je pense que j'irai). Le と joue le rôle de guillemets autour de la pensée.",
+      "Pas certain de toi ? たぶん (sans doute) en tête de phrase pose l'incertitude : たぶんたかいとおもいます. Et pour rendre la parole : どうおもいますか — qu'en pensez-vous ?",
+      "Un avis, c'est souvent une comparaison. AよりBのほうが + adjectif : « B est plus … que A ». L'ordre compte : le gagnant porte のほうが. Tes adjectifs de la leçon 15 reprennent du service — はやい, たかい, おおきい…"
+     ],
+     "examples": [
+      {
+       "jp": "このラーメンはおいしいと思います。",
+       "kana": "このラーメンはおいしいとおもいます。",
+       "romaji": "kono rāmen wa oishii to omoimasu.",
+       "fr": "Je trouve ces ramen délicieux."
+      },
+      {
+       "jp": "多分高いと思います。",
+       "kana": "たぶんたかいとおもいます。",
+       "romaji": "tabun takai to omoimasu.",
+       "fr": "Je pense que c'est sans doute cher."
+      },
+      {
+       "jp": "どう思いますか。",
+       "kana": "どうおもいますか。",
+       "romaji": "dō omoimasu ka.",
+       "fr": "Qu'en pensez-vous ?"
+      },
+      {
+       "jp": "バスより電車のほうがはやいです。",
+       "kana": "バスよりでんしゃのほうがはやいです。",
+       "romaji": "basu yori densha no hō ga hayai desu.",
+       "fr": "Le train est plus rapide que le bus."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "motif:〜とおもいます",
+      "phrase:たぶん",
+      "motif:〜より〜のほうが"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Réagir : l'écoute active à la japonaise",
+     "body": [
+      "Une conversation japonaise est un duo : pendant que l'un parle, l'autre ponctue. Ces petites réactions — les aizuchi — ne sont pas des interruptions : elles prouvent qu'on écoute. Muet, tu sembles absent ; réactif, tu deviens un excellent interlocuteur avec trois mots.",
+      "そうですね marque l'accord en douceur — ou gagne du temps avant de répondre. なるほど accueille une explication (« je vois »). ほんとうですか relance et marque l'intérêt plus que le doute. Et すごいですね salue tout ce qui impressionne — le compliment universel.",
+      "Quand la nouvelle est mauvaise — musée fermé, plat épuisé — le duo ざんねんです (c'est dommage) puis しょうがないですね (tant pis, on n'y peut rien) permet d'encaisser avec le sourire. C'est presque une philosophie nationale."
+     ],
+     "examples": [
+      {
+       "jp": "そうですね。いい天気ですね。",
+       "kana": "そうですね。いいてんきですね。",
+       "romaji": "sō desu ne. ii tenki desu ne.",
+       "fr": "Oui, c'est vrai. Il fait beau, hein."
+      },
+      {
+       "jp": "本当ですか。すごいですね。",
+       "kana": "ほんとうですか。すごいですね。",
+       "romaji": "hontō desu ka. sugoi desu ne.",
+       "fr": "Vraiment ? C'est impressionnant !"
+      },
+      {
+       "jp": "なるほど、分かりました。",
+       "kana": "なるほど、わかりました。",
+       "romaji": "naruhodo, wakarimashita.",
+       "fr": "Je vois — compris."
+      },
+      {
+       "jp": "電車がありません。しょうがないですね。",
+       "kana": "でんしゃがありません。しょうがないですね。",
+       "romaji": "densha ga arimasen. shōganai desu ne.",
+       "fr": "Il n'y a pas de train. Tant pis, on n'y peut rien."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "phrase:そうですね",
+      "phrase:なるほど",
+      "phrase:ほんとうですか",
+      "phrase:すごいですね",
+      "phrase:ざんねんです",
+      "phrase:しょうがないですね"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Justifier : から, ので et les connecteurs",
+     "body": [
+      "Un avis pèse plus lourd avec une raison. 〜から (parce que) se colle à la fin de la cause, et la cause vient avant la conséquence — l'inverse du français : たかいですから、かいません — c'est cher, donc je n'achète pas.",
+      "〜ので fait le même travail en plus doux et plus poli — idéal pour s'excuser ou préparer une demande : とおいので、タクシーでいきます. Entre amis, から suffit ; face au staff, ので arrondit les angles.",
+      "Pour lier des phrases entières, trois connecteurs en tête de phrase : でも (mais), それから (ensuite), だから (donc). あさごはんをたべました。それから、おてらをみました。— et voilà le récit de ta journée au passé de la leçon 20. Avec 〜とおもいます, les réactions d'écoute et ces liaisons, tu tiens une vraie conversation."
+     ],
+     "examples": [
+      {
+       "jp": "高いですから、買いません。",
+       "kana": "たかいですから、かいません。",
+       "romaji": "takai desu kara, kaimasen.",
+       "fr": "C'est cher, donc je n'achète pas."
+      },
+      {
+       "jp": "遠いので、タクシーで行きます。",
+       "kana": "とおいので、タクシーでいきます。",
+       "romaji": "tōi node, takushī de ikimasu.",
+       "fr": "Comme c'est loin, j'y vais en taxi."
+      },
+      {
+       "jp": "高いです。でも、おいしいです。",
+       "kana": "たかいです。でも、おいしいです。",
+       "romaji": "takai desu. demo, oishii desu.",
+       "fr": "C'est cher. Mais c'est délicieux."
+      },
+      {
+       "jp": "明日は晴れです。だから、公園に行きます。",
+       "kana": "あしたははれです。だから、こうえんにいきます。",
+       "romaji": "ashita wa hare desu. dakara, kōen ni ikimasu.",
+       "fr": "Demain il fera beau. Donc, je vais au parc."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "motif:〜から",
+      "motif:〜ので",
+      "phrase:でも",
+      "phrase:それから",
+      "phrase:だから"
+     ]
+    }
+   ],
+   "newCards": []
+  },
+  {
+   "id": "lecon-26-politesse-superieure",
+   "numero": 26,
+   "title": "La politesse supérieure",
+   "fil": "Le dernier étage de la politesse : demander une vraie faveur et rendre les honneurs.",
+   "steps": [
+    {
+     "kind": "expose",
+     "title": "L'échelle des demandes : 〜ていただけますか",
+     "body": [
+      "Depuis la leçon 2, tu gravis une échelle sans la voir : 〜をください (donnez-moi — direct, parfait pour commander), 〜をおねがいします (plus doux, pour les services), 〜てもらえますか (pourriez-vous — la demande de service), et aujourd'hui le dernier barreau : 〜ていただけますか, la demande très polie.",
+      "La mécanique est celle de もらえますか : la forme en て que tu connais depuis la leçon 13, suivie de いただけますか. かいてもらえますか devient かいていただけますか — même sens, un cran de déférence en plus. Réserve-le aux vraies faveurs : garder les bagages hors horaires, prendre la photo du groupe, déranger quelqu'un de visiblement occupé.",
+      "Pour les grandes occasions, annonce la couleur : おねがいがあります (j'ai une faveur à vous demander). Ton interlocuteur se rend disponible — puis tu exposes ta demande, en ていただけますか évidemment."
+     ],
+     "examples": [
+      {
+       "jp": "写真を撮っていただけますか。",
+       "kana": "しゃしんをとっていただけますか。",
+       "romaji": "shashin o totte itadakemasu ka.",
+       "fr": "Pourriez-vous prendre une photo, s'il vous plaît ? (très poli)"
+      },
+      {
+       "jp": "タクシーを呼んでいただけますか。",
+       "kana": "タクシーをよんでいただけますか。",
+       "romaji": "takushī o yonde itadakemasu ka.",
+       "fr": "Pourriez-vous appeler un taxi ? (un cran au-dessus de もらえますか)"
+      },
+      {
+       "jp": "お願いがあります。荷物を預かっていただけますか。",
+       "kana": "おねがいがあります。にもつをあずかっていただけますか。",
+       "romaji": "onegai ga arimasu. nimotsu o azukatte itadakemasu ka.",
+       "fr": "J'ai une faveur à vous demander. Pourriez-vous garder mes bagages ?"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "motif:〜ていただけますか",
+      "phrase:おねがいがあります"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Les gestes qui marquent",
+     "body": [
+      "La politesse japonaise ne tient pas que dans la grammaire : une poignée de formules rituelles, toujours les mêmes, font mouche à chaque fois. En voici quatre qui changent la couleur d'un échange.",
+      "おさきにどうぞ (après vous) — ascenseur, porte, file d'attente : deux secondes, effet garanti. おかげさまで (grâce à vous) est la réponse modeste par excellence : à げんきですか, on répond おかげさまで、げんきです — même si la personne n'y est pour rien.",
+      "On te complimente — すごいですね ! ? La modestie impose とんでもないです (pas du tout, je vous en prie), jamais un merci. Et à qui part en voyage ou rentre chez lui : きをつけて — bonne route. Si on te le dit à toi, réponds はい、ありがとうございます."
+     ],
+     "examples": [
+      {
+       "jp": "お先にどうぞ。",
+       "kana": "おさきにどうぞ。",
+       "romaji": "osaki ni dōzo.",
+       "fr": "Après vous, je vous en prie."
+      },
+      {
+       "jp": "おかげさまで、げんきです。",
+       "kana": "おかげさまで、げんきです。",
+       "romaji": "okagesama de, genki desu.",
+       "fr": "Grâce à vous, je vais bien. (réponse modeste à « comment allez-vous ? »)"
+      },
+      {
+       "jp": "「すごいですね！」「とんでもないです。」",
+       "kana": "「すごいですね！」「とんでもないです。」",
+       "romaji": "sugoi desu ne! tondemonai desu.",
+       "fr": "« C'est impressionnant ! » « Pas du tout, je vous en prie. »"
+      },
+      {
+       "jp": "「明日、きょうとに行きます。」「気をつけて！」",
+       "kana": "「あした、きょうとにいきます。」「きをつけて！」",
+       "romaji": "ashita, kyōto ni ikimasu. ki o tsukete!",
+       "fr": "« Demain, je vais à Kyōto. » « Bonne route ! »"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "phrase:おさきにどうぞ",
+      "phrase:おかげさまで",
+      "phrase:とんでもないです",
+      "phrase:きをつけて"
+     ]
+    },
+    {
+     "kind": "expose",
+     "title": "Reconnaître le keigo qu'on reçoit",
+     "body": [
+      "Le staff japonais te parle en keigo, un registre encore au-dessus du tien. Bonne nouvelle : tu n'as rien à produire — seulement reconnaître, pour ne plus jamais être pris de court.",
+      "かしこまりました (bien entendu) scelle ta commande au restaurant ou à l'hôtel — le « très bien, monsieur » du service japonais. ようこそ (bienvenue !) t'accueille à l'aéroport ou au ryokan : ようこそ、にほんへ. Un sourire et un signe de tête suffisent.",
+      "Au moment de partir, on te raccompagnera d'un おきをつけて — la version cérémonieuse de きをつけて. Réponds ありがとうございます en t'inclinant légèrement. Avec いらっしゃいませ et しょうしょうおまちください déjà croisés en chemin, la panoplie du staff n'a plus de secret pour toi."
+     ],
+     "examples": [
+      {
+       "jp": "かしこまりました。少々お待ちください。",
+       "kana": "かしこまりました。しょうしょうおまちください。",
+       "romaji": "kashikomarimashita. shōshō omachi kudasai.",
+       "fr": "Bien entendu. Un instant, s'il vous plaît. (dit par le staff)"
+      },
+      {
+       "jp": "ようこそ、日本へ！",
+       "kana": "ようこそ、にほんへ！",
+       "romaji": "yōkoso, nihon e!",
+       "fr": "Bienvenue au Japon !"
+      },
+      {
+       "jp": "ありがとうございました。お気をつけて。",
+       "kana": "ありがとうございました。おきをつけて。",
+       "romaji": "arigatō gozaimashita. o-ki o tsukete.",
+       "fr": "Merci de votre visite. Prenez soin de vous. (le staff, en te raccompagnant)"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "cardIds": [
+      "phrase:かしこまりました",
+      "phrase:ようこそ",
+      "phrase:おきをつけて"
+     ]
+    }
+   ],
+   "newCards": []
+  }
+ ],
+ "horsParcours": [
+  "phrase:こんにちは",
+  "phrase:おはようございます",
+  "phrase:こんばんは",
+  "phrase:ありがとうございます",
+  "phrase:すみません",
+  "phrase:ごめんなさい"
+ ]
+}

@@ -1,24 +1,14 @@
+import { ALL_CARDS } from './cards';
 import { KANA_CARDS, toKatakana } from './kana';
-import { NIVEAU3_GROUPS } from './niveau3';
-import { NIVEAU4_GROUPS } from './niveau4';
-import { PATTERN_GROUPS } from './patterns';
-import { PHRASE_GROUPS, type PhraseGroup } from './phrases';
+import { HORS_PARCOURS_IDS } from './lecons';
 import type { Card, KanaCard, Script } from './types';
-import { VERB_GROUPS } from './verbs';
-import { VOCAB_GROUPS } from './vocab';
 
-// Le parcours : des blocs thématiques d'environ 5 minutes (5 à 12 cartes),
-// organisés en niveaux qui montent — un vrai programme, à parcourir librement.
+// Le texte (phrases, verbes, motifs, vocabulaire) est organisé en LEÇONS
+// progressives (src/data/lecons.ts) — les blocs ci-dessous couvrent le reste :
+// les deux pistes kana (~5 min par bloc) et les rappels rejouables.
 // Leçon : introduit les cartes puis les interroge — « faite » quand toutes
 // ses cartes ont été vues. Exercice : drill rejouable à volonté.
-export type Section =
-  | 'Niveau 1 — Survie'
-  | 'Niveau 2 — Sur place'
-  | 'Niveau 3 — Construire'
-  | 'Niveau 4 — S’exprimer'
-  | 'Vocabulaire'
-  | 'Hiragana'
-  | 'Katakana';
+export type Section = 'Hiragana' | 'Katakana' | 'Rappels';
 
 export interface Block {
   id: string;
@@ -81,70 +71,25 @@ function kanaDrill(script: Script): Block {
   };
 }
 
-const ALL_GROUPS: PhraseGroup[] = [
-  ...PHRASE_GROUPS,
-  ...VERB_GROUPS,
-  ...PATTERN_GROUPS,
-  ...NIVEAU3_GROUPS,
-  ...NIVEAU4_GROUPS,
-  ...VOCAB_GROUPS,
-];
+const byId = new Map(ALL_CARDS.map((c) => [c.id, c]));
 
-/** Compose une section de niveau à partir d'ids de groupes, dans cet ordre. */
-function niveau(section: Section, ids: string[]): Block[] {
-  return ids.map((id) => {
-    const group = ALL_GROUPS.find((g) => g.id === id);
-    if (!group) throw new Error(`groupe introuvable : ${id}`);
-    return { id: group.id, title: group.title, section, kind: 'lecon' as const, cards: group.cards };
-  });
+/** Les politesses basiques zappées par le programme, rejouables librement. */
+function rappelsBlock(): Block {
+  return {
+    id: 'rappels-connues',
+    title: 'Formules déjà connues',
+    section: 'Rappels',
+    kind: 'exercice',
+    cards: HORS_PARCOURS_IDS.map((id) => byId.get(id)).filter((c): c is Card => !!c),
+  };
 }
 
 export const BLOCKS: readonly Block[] = [
-  ...niveau('Niveau 1 — Survie', ['politesse-1', 'politesse-2', 'survie', 'verbes-1', 'motifs-1']),
-  ...niveau('Niveau 2 — Sur place', [
-    'restaurant-1',
-    'restaurant-2',
-    'konbini',
-    'train',
-    'hotel',
-    'boutique',
-    'chemin',
-    'urgences',
-    'smalltalk',
-    'verbes-2',
-    'motifs-2',
-  ]),
-  ...niveau('Niveau 3 — Construire', [
-    'nombres-1',
-    'nombres-2',
-    'temps',
-    'adjectifs',
-    'questions',
-    'particules',
-  ]),
-  ...niveau('Niveau 4 — S’exprimer', ['avis', 'projets', 'liaisons', 'politesse-sup']),
-  ...niveau('Vocabulaire', [
-    'vocab-manger',
-    'vocab-plats',
-    'vocab-ville',
-    'vocab-transport',
-    'vocab-objets',
-    'vocab-reperes',
-    'vocab-gens',
-    'vocab-meteo',
-  ]),
   ...kanaLessons('hiragana'),
   kanaDrill('hiragana'),
   ...kanaLessons('katakana'),
   kanaDrill('katakana'),
+  rappelsBlock(),
 ];
 
-export const SECTIONS: readonly Section[] = [
-  'Niveau 1 — Survie',
-  'Niveau 2 — Sur place',
-  'Niveau 3 — Construire',
-  'Niveau 4 — S’exprimer',
-  'Vocabulaire',
-  'Hiragana',
-  'Katakana',
-];
+export const SECTIONS: readonly Section[] = ['Hiragana', 'Katakana', 'Rappels'];

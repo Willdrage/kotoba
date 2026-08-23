@@ -5,11 +5,18 @@ installée sur le téléphone, elle ne dépend plus jamais du réseau ni du PC.
 
 ## Le principe
 
-Un **parcours de blocs thématiques d'environ 5 minutes**, organisé en niveaux qui
-montent : Niveau 1 Survie, Niveau 2 Sur place (scènes de voyage), Niveau 3 Construire
-(nombres, heure, adjectifs, questions, particules), Niveau 4 S'exprimer (avis, projets,
-liaisons, politesse supérieure) — plus les deux pistes kana par familles de sons.
-On avance à sa guise — aucun plafond quotidien, jamais de « reviens demain ».
+Un **programme de 26 leçons progressives**, conçu par un agent pédagogue dédié
+([.claude/agents/pedagogue-japonais.md](.claude/agents/pedagogue-japonais.md)) :
+chaque leçon a un fil conducteur (un objectif de communication), une seule notion
+grammaticale nouvelle, des **exposés** avec exemples, du vocabulaire au service de
+la notion, et s'ouvre sur un **quiz de révision de la leçon précédente** (généré
+automatiquement). Les politesses basiques déjà connues sont hors parcours
+(bloc « Rappels » rejouable). S'y ajoutent les deux pistes kana par familles de
+sons. On avance à sa guise — aucun plafond quotidien, jamais de « reviens demain ».
+
+Le programme vit dans `src/data/generated/lessons.json` (importé/validé par
+`scripts/import-lessons.mjs`) ; les decks de cartes restent la source du contenu
+(`src/data/*.ts`), les leçons les référencent par id.
 
 Les phrases s'affichent en **écriture naturelle (kanji) avec la lecture kana dessous**
 et le romaji ; la police embarquée est sous-ensemblée sur les kanji réellement utilisés

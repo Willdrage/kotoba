@@ -55,7 +55,7 @@ Implémente **FSRS** (pas SM-2) avec les paramètres par défaut publiés. **Pas
 
 ## Les blocs de cours, colonne vertébrale de l'app
 
-L'app présente un **parcours de blocs thématiques d'environ 5 minutes** chacun (une famille de kana, un thème de phrases, un piège visuel…), organisé en **niveaux qui montent** — un vrai programme : Niveau 1 Survie (politesse, se comprendre, verbes et motifs essentiels), Niveau 2 Sur place (les scènes de voyage), Niveau 3 Construire (nombres, compteurs, heure, adjectifs, questions, particules), Niveau 4 S'exprimer (avis, projets, liaisons entre phrases, politesse supérieure) — plus les deux pistes kana. J'avance à ma guise : je peux enchaîner un bloc ou dix, refaire un bloc déjà fait, sauter où je veux. Chaque bloc a une barre de progression et peut être mis en pause.
+L'app présente un **programme de leçons complètes et progressives** (conçu et maintenu par l'agent pédagogue `.claude/agents/pedagogue-japonais.md`) : chaque leçon a un **fil conducteur** (un objectif de communication : se présenter, désigner et demander, se déplacer, payer…), UNE notion grammaticale nouvelle, des **exposés** courts avec exemples (kanji, lecture kana, romaji, français), et le vocabulaire que la notion rend immédiatement utilisable. Chaque leçon s'ouvre sur un **petit quiz de révision de la leçon précédente**, généré automatiquement. Les politesses basiques déjà connues sont zappées (bloc « Rappels » rejouable, hors parcours). S'y ajoutent les deux pistes kana (~5 min par bloc). J'avance à ma guise : je peux enchaîner une leçon ou dix, refaire une leçon déjà faite, sauter où je veux. Chaque séance a une barre de progression et peut être mise en pause.
 
 Deux natures de blocs :
 

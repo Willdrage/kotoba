@@ -21,7 +21,7 @@ export type KanaVariant = 'base' | 'dakuten' | 'handakuten' | 'yoon' | 'special'
 /** production : je dois savoir la sortir · recognition : je dois seulement la comprendre. */
 export type CardSkill = 'recognition' | 'production';
 
-export type DeckId = 'kana' | 'phrases' | 'verbes' | 'motifs' | 'vocab';
+export type DeckId = 'kana' | 'phrases' | 'verbes' | 'motifs' | 'vocab' | 'lecon';
 
 interface CardBase {
   id: string;
@@ -100,4 +100,38 @@ export interface DaySessionRecord {
   secondsSpent: number;
   reviewsDone: number;
   newSeen: number;
+}
+
+// ---- Leçons : le programme progressif ----
+
+export interface LessonExample {
+  jp: string; // écriture naturelle (kanji)
+  kana: string;
+  romaji: string;
+  fr: string;
+}
+
+/** Écran d'explication dans une leçon : le cours lui-même. */
+export interface ExposeStep {
+  kind: 'expose';
+  title: string;
+  body: string[]; // paragraphes courts, en français
+  examples?: LessonExample[];
+}
+
+/** Série de cartes (existantes, référencées par id) travaillées en QCM. */
+export interface CardsStep {
+  kind: 'cards';
+  cardIds: string[];
+}
+
+export type LessonStep = ExposeStep | CardsStep;
+
+export interface Lesson {
+  id: string;
+  numero: number;
+  title: string;
+  /** Le fil conducteur, en une phrase : ce que la leçon apprend à FAIRE. */
+  fil: string;
+  steps: LessonStep[];
 }

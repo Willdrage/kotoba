@@ -1,19 +1,21 @@
 import type { AppData } from '../App';
 import { BLOCKS, SECTIONS, type Block } from '../data/blocks';
 import { ALL_CARDS } from '../data/cards';
-import type { Card } from '../data/types';
+import { LESSONS } from '../data/lecons';
+import type { Card, Lesson } from '../data/types';
 import { dueCards } from '../engine/queue';
+import { lessonCardIds, lessonSeenCount, lessonSessionPlan } from '../lib/lessonPlan';
 import type { SessionPlan } from './Session';
 
 /** Taille d'un bloc de révisions : ~5 minutes, rejouable tant qu'il reste des dues. */
 const REVIEW_CHUNK = 20;
 
-function lessonPlan(block: Block, data: AppData): SessionPlan {
+function blockPlan(block: Block, data: AppData): SessionPlan {
   return {
     title: block.title,
     items: block.cards.map((card) => {
       const isNew = !data.schedules.has(card.id);
-      return { card, isNew, intro: isNew && block.kind === 'lecon' };
+      return { kind: 'card', card, isNew, intro: isNew && block.kind === 'lecon' };
     }),
   };
 }
@@ -21,8 +23,48 @@ function lessonPlan(block: Block, data: AppData): SessionPlan {
 function reviewPlan(due: Card[]): SessionPlan {
   return {
     title: 'Révisions',
-    items: due.slice(0, REVIEW_CHUNK).map((card) => ({ card, isNew: false, intro: false })),
+    items: due
+      .slice(0, REVIEW_CHUNK)
+      .map((card) => ({ kind: 'card', card, isNew: false, intro: false })),
   };
+}
+
+function StateBadge({ seen, total, replayable }: { seen: number; total: number; replayable?: boolean }) {
+  const done = seen >= total;
+  let state: string;
+  if (replayable) state = '↻';
+  else if (done) state = '✓';
+  else if (seen > 0) state = `${seen}/${total}`;
+  else state = '›';
+  return (
+    <span className={`block-state ${done && !replayable ? 'block-state-done' : ''}`}>{state}</span>
+  );
+}
+
+function LessonRow({
+  lesson,
+  prev,
+  data,
+  onStart,
+}: {
+  lesson: Lesson;
+  prev: Lesson | null;
+  data: AppData;
+  onStart: (plan: SessionPlan) => void;
+}) {
+  const total = lessonCardIds(lesson).length;
+  const seen = lessonSeenCount(lesson, data.schedules);
+  return (
+    <button className="block-row" onClick={() => onStart(lessonSessionPlan(lesson, prev, data))}>
+      <span className="block-main">
+        <span className="block-title">
+          {lesson.numero}. {lesson.title}
+        </span>
+        <span className="block-sub">{lesson.fil}</span>
+      </span>
+      <StateBadge seen={seen} total={total} />
+    </button>
+  );
 }
 
 function BlockRow({
@@ -36,16 +78,8 @@ function BlockRow({
 }) {
   const seen = block.cards.filter((c) => data.schedules.has(c.id)).length;
   const total = block.cards.length;
-  const done = seen >= total;
-
-  let state: string;
-  if (block.kind === 'exercice') state = '↻';
-  else if (done) state = '✓';
-  else if (seen > 0) state = `${seen}/${total}`;
-  else state = '›';
-
   return (
-    <button className="block-row" onClick={() => onStart(lessonPlan(block, data))}>
+    <button className="block-row" onClick={() => onStart(blockPlan(block, data))}>
       <span className="block-main">
         <span className="block-title">{block.title}</span>
         <span className="block-sub">
@@ -54,9 +88,7 @@ function BlockRow({
             : `${total} cartes · ~5 min`}
         </span>
       </span>
-      <span className={`block-state ${done && block.kind === 'lecon' ? 'block-state-done' : ''}`}>
-        {state}
-      </span>
+      <StateBadge seen={seen} total={total} replayable={block.kind === 'exercice'} />
     </button>
   );
 }
@@ -114,14 +146,32 @@ export function Home({
       )}
 
       <div className="block-list">
-        {SECTIONS.map((section) => (
-          <section key={section}>
-            <h2 className="family-title">{section}</h2>
-            {BLOCKS.filter((b) => b.section === section).map((block) => (
-              <BlockRow key={block.id} block={block} data={data} onStart={onStart} />
+        {LESSONS.length > 0 && (
+          <section>
+            <h2 className="family-title">Leçons</h2>
+            {LESSONS.map((lesson, i) => (
+              <LessonRow
+                key={lesson.id}
+                lesson={lesson}
+                prev={i > 0 ? LESSONS[i - 1] : null}
+                data={data}
+                onStart={onStart}
+              />
             ))}
           </section>
-        ))}
+        )}
+        {SECTIONS.map((section) => {
+          const blocks = BLOCKS.filter((b) => b.section === section);
+          if (blocks.length === 0) return null;
+          return (
+            <section key={section}>
+              <h2 className="family-title">{section}</h2>
+              {blocks.map((block) => (
+                <BlockRow key={block.id} block={block} data={data} onStart={onStart} />
+              ))}
+            </section>
+          );
+        })}
       </div>
 
       <nav className="home-links">

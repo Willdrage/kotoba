@@ -1,4 +1,5 @@
 import { KANA_CARDS } from './kana';
+import { LESSON_CARDS } from './lecons';
 import { NIVEAU3_CARDS } from './niveau3';
 import { NIVEAU4_CARDS } from './niveau4';
 import { PATTERN_CARDS } from './patterns';
@@ -16,4 +17,5 @@ export const ALL_CARDS: readonly Card[] = [
   ...NIVEAU3_CARDS,
   ...NIVEAU4_CARDS,
   ...VOCAB_CARDS,
+  ...LESSON_CARDS,
 ];
