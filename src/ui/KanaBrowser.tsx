@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import type { AppData } from '../App';
 import { familyLabel, KANA_CARDS, kanaLabel } from '../data/kana';
 import type { KanaCard, Script } from '../data/types';
@@ -24,6 +24,23 @@ const STATUS_TITLES: Record<Status, string> = {
 export function KanaBrowser({ data, onBack }: { data: AppData; onBack: () => void }) {
   const [script, setScript] = useState<Script>('hiragana');
   const [selected, setSelected] = useState<KanaCard | null>(null);
+
+  // La fiche empile sa propre entrée d'historique : le retour Android la ferme
+  // au lieu de quitter l'écran (App laisse passer les pops tant que la
+  // sentinelle de route est en place).
+  const openCard = (card: KanaCard) => {
+    setSelected(card);
+    history.pushState({ kotoba: 'overlay' }, '');
+  };
+  const closeCard = useCallback(() => {
+    if (history.state?.kotoba === 'overlay') history.back();
+    else setSelected(null);
+  }, []);
+  useEffect(() => {
+    const onPop = () => setSelected(null);
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
+  }, []);
 
   const families = useMemo(() => {
     const map = new Map<string, KanaCard[]>();
@@ -75,7 +92,7 @@ export function KanaBrowser({ data, onBack }: { data: AppData; onBack: () => voi
                   <button
                     key={card.id}
                     className={`kana-tile kana-tile-${status}`}
-                    onClick={() => setSelected(card)}
+                    onClick={() => openCard(card)}
                     title={STATUS_TITLES[status]}
                   >
                     <span className="jp kana-tile-glyph" lang="ja">
@@ -90,7 +107,7 @@ export function KanaBrowser({ data, onBack }: { data: AppData; onBack: () => voi
         ))}
       </div>
 
-      {selected && <StrokePlayer card={selected} onClose={() => setSelected(null)} />}
+      {selected && <StrokePlayer card={selected} onClose={closeCard} />}
     </div>
   );
 }

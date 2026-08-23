@@ -55,7 +55,7 @@ Implémente **FSRS** (pas SM-2) avec les paramètres par défaut publiés. **Pas
 
 ## Les blocs de cours, colonne vertébrale de l'app
 
-L'app présente un **parcours de blocs thématiques d'environ 5 minutes** chacun (une famille de kana, un thème de phrases, un piège visuel…). J'avance à ma guise : je peux enchaîner un bloc ou dix, refaire un bloc déjà fait, sauter où je veux. Chaque bloc a une barre de progression et peut être mis en pause.
+L'app présente un **parcours de blocs thématiques d'environ 5 minutes** chacun (une famille de kana, un thème de phrases, un piège visuel…), organisé en **niveaux qui montent** — un vrai programme : Niveau 1 Survie (politesse, se comprendre, verbes et motifs essentiels), Niveau 2 Sur place (les scènes de voyage), Niveau 3 Construire (nombres, compteurs, heure, adjectifs, questions, particules), Niveau 4 S'exprimer (avis, projets, liaisons entre phrases, politesse supérieure) — plus les deux pistes kana. J'avance à ma guise : je peux enchaîner un bloc ou dix, refaire un bloc déjà fait, sauter où je veux. Chaque bloc a une barre de progression et peut être mis en pause.
 
 Deux natures de blocs :
 
@@ -72,7 +72,7 @@ Trois decks, à écrire toi-même intégralement — c'est le cœur de l'app et 
 
 **1. Kana.** Hiragana et katakana. Reconnaissance en QCM à 4 choix, progressive par familles de sons, avec les pièges classiques regroupés délibérément : シ/ツ, ソ/ン, き/さ, ね/れ/わ, る/ろ. Inclus dakuten, handakuten, yōon et sokuon. Tracé animé (données KanjiVG embarquées) en consultation, pas en exercice.
 
-**2. Phrases de voyage.** 120 à 150 phrases, classées par scène : politesse et formules de base, restaurant et izakaya, konbini, train et métro, hôtel et ryokan, boutique, demander son chemin, santé et urgences, small talk. Pour chaque carte : kana, romaji, français, **note d'usage** (registre, à qui on le dit, ce qui serait maladroit). Cette note est ce qui distingue une app utile d'une liste de vocabulaire.
+**2. Phrases de voyage.** 120 à 150 phrases, classées par scène : politesse et formules de base, restaurant et izakaya, konbini, train et métro, hôtel et ryokan, boutique, demander son chemin, santé et urgences, small talk. Pour chaque carte : **écriture naturelle (kanji), lecture intégrale en kana dessous**, romaji, français, **note d'usage** (registre, à qui on le dit, ce qui serait maladroit). Cette note est ce qui distingue une app utile d'une liste de vocabulaire. Les kanji ne sont pas un objectif d'étude : ils sont là pour habituer l'œil, la lecture kana fait foi. La police embarquée est sous-ensemblée sur les kanji réellement utilisés par le contenu.
 
 **3. Motifs de phrases.** Une vingtaine de patrons productifs (`〜はどこですか`, `〜をください`, `〜てもいいですか`, `〜がありますか`) avec des emplacements substituables, pour fabriquer mes propres phrases plutôt que réciter.
 

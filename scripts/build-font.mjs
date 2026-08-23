@@ -1,5 +1,7 @@
 // Télécharge Klee One (Google Fonts, licence OFL) puis produit un sous-ensemble
-// woff2 limité aux kana + ponctuation japonaise + ASCII, embarqué dans le build.
+// woff2 : kana + ponctuation japonaise + ASCII + tous les KANJI réellement
+// utilisés par le contenu (scannés dans src/data/*.ts). À relancer après tout
+// ajout de kanji au contenu. Écrit aussi coverage.json (vérifié par les tests).
 // Le TTF source est mis en cache dans vendor/fonts/ (ignoré par git).
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -19,17 +21,34 @@ function range(from, to) {
   return s;
 }
 
-// ASCII + ponctuation CJK + hiragana + katakana (avec signes combinants) + ！？～
+// Kanji réellement utilisés : scan des fichiers de contenu.
+async function collectKanji() {
+  const dataDir = 'src/data';
+  const found = new Set();
+  for (const name of await fs.readdir(dataDir)) {
+    if (!name.endsWith('.ts')) continue;
+    const text = await fs.readFile(path.join(dataDir, name), 'utf8');
+    for (const m of text.matchAll(/[々一-鿿]/g)) found.add(m[0]);
+  }
+  return [...found].sort();
+}
+
+// ASCII + ponctuation CJK + hiragana + katakana (avec signes combinants) + ！？～ + kanji du contenu
+const kanji = await collectKanji();
 const TEXT =
   range(0x20, 0x7e) +
   range(0x3000, 0x303f) +
   range(0x3041, 0x3096) +
   range(0x3099, 0x309f) +
   range(0x30a0, 0x30ff) +
-  '！？～';
+  '！？～' +
+  kanji.join('');
 
 await fs.mkdir(VENDOR, { recursive: true });
 await fs.mkdir(OUT, { recursive: true });
+
+await fs.writeFile(path.join(OUT, 'coverage.json'), JSON.stringify({ kanji: kanji.join('') }));
+console.log(`${kanji.length} kanji inclus dans le sous-ensemble`);
 
 for (const f of FONTS) {
   const ttfPath = path.join(VENDOR, `${f.out}.ttf`);

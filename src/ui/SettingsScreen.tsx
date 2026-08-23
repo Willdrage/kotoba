@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import type { AppData } from '../App';
 import { db } from '../data/db';
 import { ensurePersistence } from '../lib/storage';
@@ -14,7 +14,17 @@ export function SettingsScreen({
 }) {
   const [persisted, setPersisted] = useState(data.persisted);
 
-  const offlineReady = !!navigator.serviceWorker?.controller;
+  // `controller` est null lors de la toute première visite (le SW ne réclame
+  // pas la page) : on interroge aussi l'enregistrement actif.
+  const [offlineReady, setOfflineReady] = useState(!!navigator.serviceWorker?.controller);
+  useEffect(() => {
+    void navigator.serviceWorker
+      ?.getRegistration()
+      .then((r) => {
+        if (r?.active) setOfflineReady(true);
+      })
+      .catch(() => {});
+  }, []);
 
   async function resetProgress() {
     if (!window.confirm('Effacer toute la progression (journal des révisions) ?')) return;

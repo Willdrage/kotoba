@@ -1,4 +1,6 @@
 import { KANA_CARDS } from './kana';
+import { NIVEAU3_CARDS } from './niveau3';
+import { NIVEAU4_CARDS } from './niveau4';
 import { PATTERN_CARDS } from './patterns';
 import { PHRASE_CARDS } from './phrases';
 import type { Card } from './types';
@@ -10,4 +12,6 @@ export const ALL_CARDS: readonly Card[] = [
   ...PHRASE_CARDS,
   ...VERB_CARDS,
   ...PATTERN_CARDS,
+  ...NIVEAU3_CARDS,
+  ...NIVEAU4_CARDS,
 ];

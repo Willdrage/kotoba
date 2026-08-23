@@ -5,10 +5,15 @@ installée sur le téléphone, elle ne dépend plus jamais du réseau ni du PC.
 
 ## Le principe
 
-Un **parcours de blocs thématiques d'environ 5 minutes** : kana par familles de sons,
-phrases de voyage par scène (restaurant, konbini, train, hôtel…), verbes essentiels,
-motifs de phrases productifs. On avance à sa guise — aucun plafond quotidien, jamais
-de « reviens demain ».
+Un **parcours de blocs thématiques d'environ 5 minutes**, organisé en niveaux qui
+montent : Niveau 1 Survie, Niveau 2 Sur place (scènes de voyage), Niveau 3 Construire
+(nombres, heure, adjectifs, questions, particules), Niveau 4 S'exprimer (avis, projets,
+liaisons, politesse supérieure) — plus les deux pistes kana par familles de sons.
+On avance à sa guise — aucun plafond quotidien, jamais de « reviens demain ».
+
+Les phrases s'affichent en **écriture naturelle (kanji) avec la lecture kana dessous**
+et le romaji ; la police embarquée est sous-ensemblée sur les kanji réellement utilisés
+(`npm run assets` après tout ajout de contenu, un test vérifie la couverture).
 
 En dessous, **FSRS** (implémentation officielle [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs),
 paramètres par défaut) planifie l'entretien de la mémoire : un bloc **Révisions**

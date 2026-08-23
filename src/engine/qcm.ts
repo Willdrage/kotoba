@@ -76,6 +76,11 @@ function kanaQcm(card: KanaCard, pool: KanaCard[], rand: () => number, forcedMod
   };
 }
 
+/** Sous-texte d'un choix japonais : la lecture kana, ou le romaji si identiques. */
+function phraseSub(c: PhraseCard): string {
+  return c.kanji !== c.kana ? c.kana : c.romaji;
+}
+
 function phraseQcm(
   card: PhraseCard,
   pool: PhraseCard[],
@@ -83,7 +88,7 @@ function phraseQcm(
   forcedMode?: StudyMode,
 ): Qcm {
   const mode: StudyMode = forcedMode ?? (rand() < 0.5 ? 'qcm-jp-fr' : 'qcm-fr-jp');
-  const textOf = (c: PhraseCard) => (mode === 'qcm-jp-fr' ? c.french : c.kana);
+  const textOf = (c: PhraseCard) => (mode === 'qcm-jp-fr' ? c.french : c.kanji);
   // même scène d'abord, puis même deck
   const distractors = pickDistractors(
     card,
@@ -95,10 +100,10 @@ function phraseQcm(
   const toChoice = (c: PhraseCard, correct: boolean): QcmChoice =>
     mode === 'qcm-jp-fr'
       ? { cardId: c.id, text: c.french, correct }
-      : { cardId: c.id, text: c.kana, sub: c.romaji, correct };
+      : { cardId: c.id, text: c.kanji, sub: phraseSub(c), correct };
   return {
     mode,
-    prompt: mode === 'qcm-jp-fr' ? card.kana : card.french,
+    prompt: mode === 'qcm-jp-fr' ? card.kanji : card.french,
     promptSub: mode === 'qcm-jp-fr' ? card.romaji : undefined,
     choices: shuffled([toChoice(card, true), ...distractors.map((c) => toChoice(c, false))], rand),
   };

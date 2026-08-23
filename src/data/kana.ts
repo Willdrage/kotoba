@@ -254,6 +254,11 @@ function makeCard(
 ): KanaCard {
   const [hiraGlyph, romaji, label, note] = item;
   const glyph = script === 'katakana' ? toKatakana(hiraGlyph) : hiraGlyph;
+  // Les familles yōon sont indexées par leur base dans le script courant.
+  const scriptFamily =
+    script === 'katakana' && variant === 'yoon'
+      ? toKatakana(family[0]) + family.slice(1)
+      : family;
   return {
     id: `kana:${glyph}`,
     deckId: 'kana',
@@ -264,10 +269,12 @@ function makeCard(
     romaji,
     label,
     script,
-    family,
+    family: scriptFamily,
     variant,
     confusionGroup: confusionByGlyph.get(glyph),
-    note,
+    // Les notes des lignes partagées parlent du hiragana (particules は/へ/を,
+    // exemples en hiragana) : elles seraient fausses sur la carte katakana.
+    note: script === 'hiragana' ? note : undefined,
   };
 }
 

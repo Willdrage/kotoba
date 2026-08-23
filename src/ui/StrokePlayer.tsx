@@ -48,7 +48,10 @@ function StrokeGlyph({ glyph, playKey }: { glyph: string; playKey: number }) {
       if (start === null) start = t;
       const len = lengths[stroke];
       const duration = len / SPEED;
-      const k = Math.min((t - start) / duration, 1);
+      // borne basse : pendant la pause inter-traits (start dans le futur),
+      // k serait négatif et ferait dépasser l'offset — la fin du trait
+      // suivant flasherait (motif dash périodique).
+      const k = Math.max(0, Math.min((t - start) / duration, 1));
       paths[stroke].style.strokeDashoffset = String(len * (1 - k));
       if (k >= 1) {
         stroke++;
@@ -105,8 +108,22 @@ export function StrokePlayer({ card, onClose }: { card: KanaCard; onClose: () =>
   const [playKey, setPlayKey] = useState(0);
   const glyphs = [...card.glyph];
 
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [onClose]);
+
   return (
-    <div className="overlay" role="dialog" aria-label={`Fiche ${card.glyph}`} onClick={onClose}>
+    <div
+      className="overlay"
+      role="dialog"
+      aria-modal="true"
+      aria-label={`Fiche ${card.glyph}`}
+      onClick={onClose}
+    >
       <div className="overlay-panel stroke-panel" onClick={(e) => e.stopPropagation()}>
         <div className={`stroke-glyphs ${glyphs.length > 1 ? 'stroke-glyphs-pair' : ''}`}>
           {glyphs.map((g, i) => (
@@ -121,7 +138,7 @@ export function StrokePlayer({ card, onClose }: { card: KanaCard; onClose: () =>
           {card.note && <p className="card-note">{card.note}</p>}
         </div>
         <div className="stroke-actions">
-          <button className="btn" onClick={() => setPlayKey((k) => k + 1)}>
+          <button autoFocus className="btn" onClick={() => setPlayKey((k) => k + 1)}>
             Rejouer le tracé
           </button>
           <button className="btn btn-primary" onClick={onClose}>

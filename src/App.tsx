@@ -40,15 +40,32 @@ export default function App() {
     void reload();
   }, [reload]);
 
-  // Bouton retour Android : revenir à l'accueil au lieu de fermer l'app.
+  // Historique minimal : UNE entrée sentinelle quand on n'est pas à l'accueil,
+  // remplacée (pas empilée) à chaque changement d'écran. Le bouton retour
+  // Android ramène donc toujours à l'accueil — données rechargées — puis quitte
+  // l'app. Les overlays (fiche kana) empilent leur propre entrée `overlay`,
+  // consommée par un retour sans quitter l'écran courant.
   useEffect(() => {
-    if (route.name !== 'home') {
-      history.pushState({ route: route.name }, '');
-    }
-    const onPop = () => setRoute({ name: 'home' });
+    if (route.name === 'home') return;
+    if (history.state?.kotoba) history.replaceState({ kotoba: 'route' }, '');
+    else history.pushState({ kotoba: 'route' }, '');
+  }, [route.name]);
+
+  useEffect(() => {
+    const onPop = () => {
+      // Un pop qui laisse la sentinelle en place vient de fermer un overlay
+      // géré par l'écran courant : rien à faire ici.
+      if (history.state?.kotoba) return;
+      void reload().then(() => setRoute({ name: 'home' }));
+    };
     window.addEventListener('popstate', onPop);
     return () => window.removeEventListener('popstate', onPop);
-  }, [route.name]);
+  }, [reload]);
+
+  const goHome = useCallback(() => {
+    if (history.state?.kotoba) history.back();
+    else void reload().then(() => setRoute({ name: 'home' }));
+  }, [reload]);
 
   if (!data) {
     return (
@@ -57,11 +74,6 @@ export default function App() {
       </div>
     );
   }
-
-  const goHome = async () => {
-    await reload();
-    setRoute({ name: 'home' });
-  };
 
   return (
     <div className="app">

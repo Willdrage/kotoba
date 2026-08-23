@@ -434,6 +434,12 @@ button {
   font-size: 15px;
 }
 
+/* lecture kana affichée sous l'écriture naturelle (kanji) */
+.reading-sub {
+  color: var(--muted);
+  font-size: 17px;
+}
+
 .intro-french {
   font-size: 19px;
   font-weight: 600;

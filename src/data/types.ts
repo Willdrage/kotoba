@@ -21,7 +21,7 @@ export type KanaVariant = 'base' | 'dakuten' | 'handakuten' | 'yoon' | 'special'
 /** production : je dois savoir la sortir · recognition : je dois seulement la comprendre. */
 export type CardSkill = 'recognition' | 'production';
 
-export type DeckId = 'kana' | 'phrases' | 'verbes' | 'motifs';
+export type DeckId = 'kana' | 'phrases' | 'verbes' | 'motifs' | 'vocab';
 
 interface CardBase {
   id: string;
@@ -50,7 +50,12 @@ export interface KanaCard extends CardBase {
 
 export interface PhraseCard extends CardBase {
   kind: 'phrase';
-  /** Japonais en kana uniquement (pas de kanji : police embarquée limitée aux kana). */
+  /**
+   * Écriture naturelle (kanji + kana). La police embarquée est sous-ensemblée
+   * sur les kanji réellement utilisés — `npm run assets` après tout ajout.
+   */
+  kanji: string;
+  /** Lecture intégrale en kana, affichée sous l'écriture naturelle. */
   kana: string;
   /** Hepburn avec macrons (ō, ū…). */
   romaji: string;

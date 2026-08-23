@@ -53,21 +53,23 @@ describe('QCM', () => {
     expect(modes.size).toBe(2);
   });
 
-  it('construit des QCM valides pour toutes les phrases, dans les deux directions', () => {
-    for (const card of PHRASE_CARDS) {
+  it('construit des QCM valides pour toutes les cartes de texte, dans les deux directions', () => {
+    const textCards = ALL_CARDS.filter((c) => c.kind === 'phrase');
+    for (const card of textCards) {
       for (const mode of ['qcm-jp-fr', 'qcm-fr-jp'] as const) {
         const qcm = buildQcm(card, ALL_CARDS, `${card.id}:x`, mode);
         expect(qcm.choices.length).toBe(4);
         expect(new Set(qcm.choices.map((c) => c.text)).size).toBe(4);
         expect(qcm.choices.filter((c) => c.correct).length).toBe(1);
         const correct = qcm.choices.find((c) => c.correct)!;
-        expect(correct.text).toBe(mode === 'qcm-jp-fr' ? card.french : card.kana);
+        expect(correct.text).toBe(mode === 'qcm-jp-fr' ? card.french : card.kanji);
         if (mode === 'qcm-jp-fr') {
-          expect(qcm.prompt).toBe(card.kana);
+          expect(qcm.prompt).toBe(card.kanji);
           expect(qcm.promptSub).toBe(card.romaji);
         } else {
           expect(qcm.prompt).toBe(card.french);
-          expect(correct.sub).toBe(card.romaji);
+          // sous-texte : la lecture kana, ou le romaji si écriture = lecture
+          expect(correct.sub).toBe(card.kanji !== card.kana ? card.kana : card.romaji);
         }
       }
     }
