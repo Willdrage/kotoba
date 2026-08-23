@@ -48,29 +48,23 @@ Entités : `Card`, `ReviewEvent`, `Deck`, `Settings`, `DaySession`.
 
 ## Moteur de répétition espacée
 
-Implémente **FSRS** (pas SM-2) avec les paramètres par défaut publiés. Quatre notes : À revoir / Difficile / Correct / Facile.
+Implémente **FSRS** (pas SM-2) avec les paramètres par défaut publiés. **Pas d'auto-évaluation** après la réponse : en QCM la réponse est objectivement juste ou fausse — juste → « Correct », faux → « À revoir », notés automatiquement. Un seul tap pour enchaîner.
 
 - Détection des **leeches** : une carte ratée 6 fois est suspendue et signalée.
-- **Plafond quotidien** de nouvelles cartes, calibré pour tenir dans 30 minutes.
-- **Mode rattrapage** : si je saute trois jours, étale la dette sur une semaine au lieu de me servir 200 cartes.
-- **Prévisionnel** de charge sur 30 jours.
+- **Aucun plafond bloquant** : l'algorithme planifie les révisions, il ne bride jamais l'avancement. Pas de « reviens demain ».
 
-## Le programme, colonne vertébrale de l'app
+## Les blocs de cours, colonne vertébrale de l'app
 
-L'app ne me présente pas un menu, elle me sert **la séance du jour**. Une séance de 30 minutes, découpée en blocs chronométrés, avec une barre de progression dans la séance et la possibilité de mettre en pause.
+L'app présente un **parcours de blocs thématiques d'environ 5 minutes** chacun (une famille de kana, un thème de phrases, un piège visuel…). J'avance à ma guise : je peux enchaîner un bloc ou dix, refaire un bloc déjà fait, sauter où je veux. Chaque bloc a une barre de progression et peut être mis en pause.
 
-Structure sur 12 semaines :
+Deux natures de blocs :
 
-| Semaines | Objectif | Répartition d'une séance |
-|---|---|---|
-| 1–2 | Remise à niveau kana | 20 min kana, 10 min politesse de base |
-| 3–6 | Vocabulaire et phrases par scène | 5 min kana d'entretien, 15 min phrases, 10 min écoute active |
-| 7–10 | Bascule vers la production orale | 5 min révisions dues, 15 min production, 10 min motifs de phrases |
-| 11–12 | Consolidation et mise en situation | 10 min révisions dues, 20 min simulation de conversation |
+- **Leçons** : introduisent du nouveau contenu puis l'interrogent. Un bloc est « fait » quand toutes ses cartes ont été vues au moins une fois.
+- **Exercices** : drills rejouables à volonté (ex. les pièges シ/ツ, ソ/ン).
 
-La répartition doit s'ajuster à la réalité : si j'ai 40 cartes dues, les révisions passent avant le nouveau contenu. Le programme est un cadre, pas un rail.
+En plus du parcours, un bloc **Révisions** apparaît en tête quand des cartes arrivent à échéance (FSRS) : c'est l'entretien de la mémoire, fortement suggéré mais jamais imposé.
 
-Affiche un compte à rebours jusqu'au départ et l'avancement par scène. C'est le seul élément un peu anxiogène que je veux voir.
+Pas de compte à rebours, pas de programme calendaire : la progression visible, c'est l'avancement dans les blocs.
 
 ## Contenu
 
@@ -110,9 +104,9 @@ Non négociable : mode sombre, `prefers-reduced-motion` respecté, focus clavier
 
 Livre dans cet ordre, et arrête-toi pour me montrer après chaque étape :
 
-1. Squelette PWA installable et hors-ligne + moteur FSRS + modèle de données + deck kana. Utilisable de bout en bout.
-2. Deck phrases complet + synthèse vocale + moteur de séance 30 minutes.
-3. Écoute active + tableau de bord + export/import.
+1. Squelette PWA installable et hors-ligne + moteur FSRS + modèle de données + blocs kana, phrases par scène, verbes et motifs. Utilisable de bout en bout.
+2. Synthèse vocale + écoute active.
+3. Tableau de bord + export/import.
 4. Reconnaissance vocale et simulation de conversation.
 
 Si tu dois sacrifier quelque chose, sacrifie le point 4 avant le reste.

@@ -1,0 +1,50 @@
+// Télécharge Klee One (Google Fonts, licence OFL) puis produit un sous-ensemble
+// woff2 limité aux kana + ponctuation japonaise + ASCII, embarqué dans le build.
+// Le TTF source est mis en cache dans vendor/fonts/ (ignoré par git).
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import subsetFont from 'subset-font';
+
+const FONTS = [
+  { url: 'https://raw.githubusercontent.com/google/fonts/main/ofl/kleeone/KleeOne-Regular.ttf', out: 'KleeOne-Regular' },
+  { url: 'https://raw.githubusercontent.com/google/fonts/main/ofl/kleeone/KleeOne-SemiBold.ttf', out: 'KleeOne-SemiBold' },
+];
+
+const VENDOR = 'vendor/fonts';
+const OUT = 'src/assets/fonts';
+
+function range(from, to) {
+  let s = '';
+  for (let c = from; c <= to; c++) s += String.fromCodePoint(c);
+  return s;
+}
+
+// ASCII + ponctuation CJK + hiragana + katakana (avec signes combinants) + ！？～
+const TEXT =
+  range(0x20, 0x7e) +
+  range(0x3000, 0x303f) +
+  range(0x3041, 0x3096) +
+  range(0x3099, 0x309f) +
+  range(0x30a0, 0x30ff) +
+  '！？～';
+
+await fs.mkdir(VENDOR, { recursive: true });
+await fs.mkdir(OUT, { recursive: true });
+
+for (const f of FONTS) {
+  const ttfPath = path.join(VENDOR, `${f.out}.ttf`);
+  let buf;
+  try {
+    buf = await fs.readFile(ttfPath);
+  } catch {
+    console.log('téléchargement', f.url);
+    const res = await fetch(f.url);
+    if (!res.ok) throw new Error(`${f.url} -> HTTP ${res.status}`);
+    buf = Buffer.from(await res.arrayBuffer());
+    await fs.writeFile(ttfPath, buf);
+  }
+  const woff2 = await subsetFont(buf, TEXT, { targetFormat: 'woff2' });
+  const outPath = path.join(OUT, `${f.out}.kana.woff2`);
+  await fs.writeFile(outPath, woff2);
+  console.log(outPath, `${(woff2.length / 1024).toFixed(1)} Ko`);
+}
