@@ -190,7 +190,7 @@ export const PHRASE_GROUPS: PhraseGroup[] = [
     p('旅行で来ています', 'りょこうできています', 'ryokō de kite imasu', 'Je suis ici en voyage'),
     p('とてもきれいですね', 'とてもきれいですね', 'totemo kirei desu ne', 'C’est très beau, n’est-ce pas', 'Le « ne » final cherche l’assentiment — parfait pour lancer un échange.'),
     p('お名前は何ですか', 'おなまえはなんですか', 'onamae wa nan desu ka', 'Comment vous appelez-vous ?'),
-    p('楽しかったです', 'たのしかったです', 'tanoshikatta desu', 'C’était très agréable', 'Adjectif au passé : tanoshii → tanoshikatta. Idem oishii → oishikatta.'),
+    p('楽しかったです', 'たのしかったです', 'tanoshikatta desu', 'C’était agréable, je me suis bien amusé', 'Adjectif au passé : tanoshii → tanoshikatta. « Très » : totemo tanoshikatta desu.'),
   ]),
 ];
 
