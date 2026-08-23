@@ -7,6 +7,7 @@ import { NIVEAU4_CARDS } from './niveau4';
 import { PATTERN_CARDS } from './patterns';
 import { PHRASE_CARDS } from './phrases';
 import { VERB_CARDS } from './verbs';
+import { VOCAB_CARDS } from './vocab';
 
 const TEXT_CARDS = [
   ...PHRASE_CARDS,
@@ -14,6 +15,7 @@ const TEXT_CARDS = [
   ...PATTERN_CARDS,
   ...NIVEAU3_CARDS,
   ...NIVEAU4_CARDS,
+  ...VOCAB_CARDS,
 ];
 
 function isKanaOrPunct(ch: string): boolean {

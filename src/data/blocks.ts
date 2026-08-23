@@ -5,6 +5,7 @@ import { PATTERN_GROUPS } from './patterns';
 import { PHRASE_GROUPS, type PhraseGroup } from './phrases';
 import type { Card, KanaCard, Script } from './types';
 import { VERB_GROUPS } from './verbs';
+import { VOCAB_GROUPS } from './vocab';
 
 // Le parcours : des blocs thématiques d'environ 5 minutes (5 à 12 cartes),
 // organisés en niveaux qui montent — un vrai programme, à parcourir librement.
@@ -15,6 +16,7 @@ export type Section =
   | 'Niveau 2 — Sur place'
   | 'Niveau 3 — Construire'
   | 'Niveau 4 — S’exprimer'
+  | 'Vocabulaire'
   | 'Hiragana'
   | 'Katakana';
 
@@ -85,6 +87,7 @@ const ALL_GROUPS: PhraseGroup[] = [
   ...PATTERN_GROUPS,
   ...NIVEAU3_GROUPS,
   ...NIVEAU4_GROUPS,
+  ...VOCAB_GROUPS,
 ];
 
 /** Compose une section de niveau à partir d'ids de groupes, dans cet ordre. */
@@ -120,6 +123,16 @@ export const BLOCKS: readonly Block[] = [
     'particules',
   ]),
   ...niveau('Niveau 4 — S’exprimer', ['avis', 'projets', 'liaisons', 'politesse-sup']),
+  ...niveau('Vocabulaire', [
+    'vocab-manger',
+    'vocab-plats',
+    'vocab-ville',
+    'vocab-transport',
+    'vocab-objets',
+    'vocab-reperes',
+    'vocab-gens',
+    'vocab-meteo',
+  ]),
   ...kanaLessons('hiragana'),
   kanaDrill('hiragana'),
   ...kanaLessons('katakana'),
@@ -131,6 +144,7 @@ export const SECTIONS: readonly Section[] = [
   'Niveau 2 — Sur place',
   'Niveau 3 — Construire',
   'Niveau 4 — S’exprimer',
+  'Vocabulaire',
   'Hiragana',
   'Katakana',
 ];

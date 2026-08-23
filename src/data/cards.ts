@@ -5,6 +5,7 @@ import { PATTERN_CARDS } from './patterns';
 import { PHRASE_CARDS } from './phrases';
 import type { Card } from './types';
 import { VERB_CARDS } from './verbs';
+import { VOCAB_CARDS } from './vocab';
 
 /** Tout le contenu compilé dans le bundle, tous decks confondus. */
 export const ALL_CARDS: readonly Card[] = [
@@ -14,4 +15,5 @@ export const ALL_CARDS: readonly Card[] = [
   ...PATTERN_CARDS,
   ...NIVEAU3_CARDS,
   ...NIVEAU4_CARDS,
+  ...VOCAB_CARDS,
 ];

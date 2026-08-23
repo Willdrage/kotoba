@@ -1,0 +1,113 @@
+import { phraseCard, scene, type PhraseGroup } from './phrases';
+import type { CardSkill, PhraseCard } from './types';
+
+// Vocabulaire : les noms du voyage, par thème. Un mot + un kanji d'usage,
+// la lecture kana dessous, et une note quand le mot a un piège ou un contexte.
+
+let n = 6000;
+const w = (
+  kanji: string,
+  kana: string,
+  romaji: string,
+  french: string,
+  note?: string,
+  skill: CardSkill = 'production',
+) => phraseCard('vocab', 'vocab', n++, kanji, kana, romaji, french, note, skill);
+
+export const VOCAB_GROUPS: PhraseGroup[] = [
+  scene('vocab-manger', 'Boire et manger', [
+    w('水', 'みず', 'mizu', 'eau', 'Au restaurant, demande « o-mizu » — le o- adoucit.'),
+    w('お茶', 'おちゃ', 'ocha', 'thé (vert)', 'Souvent servi gratuitement et à volonté.'),
+    w('コーヒー', 'コーヒー', 'kōhī', 'café'),
+    w('ビール', 'ビール', 'bīru', 'bière'),
+    w('ご飯', 'ごはん', 'gohan', 'riz cuit ; repas', 'Les deux sens : asagohan = petit-déjeuner, littéralement « riz du matin ».'),
+    w('パン', 'パン', 'pan', 'pain', 'Du portugais pão — un des plus vieux emprunts du japonais.'),
+    w('肉', 'にく', 'niku', 'viande', 'gyūniku = bœuf, butaniku = porc, toriniku = poulet.'),
+    w('魚', 'さかな', 'sakana', 'poisson'),
+    w('野菜', 'やさい', 'yasai', 'légumes'),
+    w('卵', 'たまご', 'tamago', 'œuf'),
+    w('ラーメン', 'ラーメン', 'rāmen', 'ramen'),
+  ]),
+  scene('vocab-plats', 'Plats — lire un menu', [
+    w('寿司', 'すし', 'sushi', 'sushi', 'Sur place on dit souvent o-sushi. Le comptoir se dit « kaiten » quand ça tourne.', 'recognition'),
+    w('刺身', 'さしみ', 'sashimi', 'sashimi (poisson cru)', undefined, 'recognition'),
+    w('焼き鳥', 'やきとり', 'yakitori', 'brochettes de poulet', 'yaki = grillé — préfixe très fréquent : yakisoba, yakiniku.', 'recognition'),
+    w('天ぷら', 'てんぷら', 'tenpura', 'tempura (beignets)', undefined, 'recognition'),
+    w('うどん', 'うどん', 'udon', 'udon (nouilles épaisses)', undefined, 'recognition'),
+    w('そば', 'そば', 'soba', 'soba (nouilles de sarrasin)', 'Aspirer les nouilles est normal et même flatteur.', 'recognition'),
+    w('丼', 'どんぶり', 'donburi', 'bol de riz garni', 'Abrégé -don sur les menus : gyūdon, katsudon, oyakodon.', 'recognition'),
+    w('カレー', 'カレー', 'karē', 'curry japonais', 'Plat national officieux — doux, servi avec du riz.', 'recognition'),
+    w('餃子', 'ぎょうざ', 'gyōza', 'raviolis grillés', undefined, 'recognition'),
+    w('おにぎり', 'おにぎり', 'onigiri', 'boulette de riz garnie', 'Le déjeuner konbini par excellence. Tire la languette n° 1 d’abord.', 'recognition'),
+  ]),
+  scene('vocab-ville', 'En ville', [
+    w('駅', 'えき', 'eki', 'gare, station'),
+    w('空港', 'くうこう', 'kūkō', 'aéroport'),
+    w('銀行', 'ぎんこう', 'ginkō', 'banque', 'Pour retirer : les ATM des konbini (7-Eleven surtout) prennent les cartes étrangères.'),
+    w('交番', 'こうばん', 'kōban', 'poste de police de quartier', 'Objets perdus, chemin, urgence — le réflexe local.'),
+    w('神社', 'じんじゃ', 'jinja', 'sanctuaire shintō', 'Portique torii à l’entrée. Temple bouddhiste = o-tera.'),
+    w('お寺', 'おてら', 'o-tera', 'temple bouddhiste'),
+    w('公園', 'こうえん', 'kōen', 'parc'),
+    w('店', 'みせ', 'mise', 'magasin, boutique'),
+    w('薬局', 'やっきょく', 'yakkyoku', 'pharmacie', 'Aussi kusuriya. Les drugstores couvrent l’essentiel sans ordonnance.'),
+    w('美術館', 'びじゅつかん', 'bijutsukan', 'musée d’art', 'Musée (histoire, sciences) = hakubutsukan.'),
+  ]),
+  scene('vocab-transport', 'Transport', [
+    w('電車', 'でんしゃ', 'densha', 'train (urbain)'),
+    w('地下鉄', 'ちかてつ', 'chikatetsu', 'métro'),
+    w('バス', 'バス', 'basu', 'bus', 'On monte souvent par l’arrière et on paie en descendant.'),
+    w('タクシー', 'タクシー', 'takushī', 'taxi', 'Les portières arrière s’ouvrent toutes seules — n’y touche pas.'),
+    w('新幹線', 'しんかんせん', 'shinkansen', 'shinkansen (TGV)'),
+    w('飛行機', 'ひこうき', 'hikōki', 'avion'),
+    w('自転車', 'じてんしゃ', 'jitensha', 'vélo'),
+    w('切符', 'きっぷ', 'kippu', 'billet, ticket'),
+    w('荷物', 'にもつ', 'nimotsu', 'bagages', 'Les takkyūbin (livraison de bagages hôtel → hôtel) valent le coup.'),
+  ]),
+  scene('vocab-objets', 'Objets du voyageur', [
+    w('財布', 'さいふ', 'saifu', 'portefeuille'),
+    w('携帯', 'けいたい', 'keitai', 'téléphone portable', 'Le mot courant est désormais sumaho (smartphone).'),
+    w('パスポート', 'パスポート', 'pasupōto', 'passeport', 'Obligatoire sur soi en tant qu’étranger — et pour la détaxe.'),
+    w('鍵', 'かぎ', 'kagi', 'clé'),
+    w('傘', 'かさ', 'kasa', 'parapluie', 'Les transparents à 500 ¥ du konbini sont l’uniforme national des jours de pluie.'),
+    w('充電器', 'じゅうでんき', 'jūdenki', 'chargeur'),
+    w('カメラ', 'カメラ', 'kamera', 'appareil photo'),
+    w('地図', 'ちず', 'chizu', 'carte, plan'),
+    w('お土産', 'おみやげ', 'omiyage', 'souvenir (cadeau)', 'Institution sociale : on rapporte des omiyage — souvent comestibles — à ses proches.'),
+    w('服', 'ふく', 'fuku', 'vêtements'),
+  ]),
+  scene('vocab-reperes', 'Se repérer', [
+    w('入り口', 'いりぐち', 'iriguchi', 'entrée'),
+    w('出口', 'でぐち', 'deguchi', 'sortie', 'Dans les grandes gares, la bonne sortie (numérotée) change tout.'),
+    w('前', 'まえ', 'mae', 'devant ; avant'),
+    w('後ろ', 'うしろ', 'ushiro', 'derrière'),
+    w('中', 'なか', 'naka', 'dedans, à l’intérieur'),
+    w('外', 'そと', 'soto', 'dehors'),
+    w('隣', 'となり', 'tonari', 'à côté (de)', 'eki no tonari — à côté de la gare.'),
+    w('信号', 'しんごう', 'shingō', 'feu tricolore'),
+    w('交差点', 'こうさてん', 'kōsaten', 'carrefour'),
+  ]),
+  scene('vocab-gens', 'Les gens', [
+    w('私', 'わたし', 'watashi', 'je, moi', 'Neutre et sûr en toute situation. Souvent omis quand le contexte suffit.'),
+    w('友達', 'ともだち', 'tomodachi', 'ami'),
+    w('家族', 'かぞく', 'kazoku', 'famille'),
+    w('人', 'ひと', 'hito', 'personne', 'En composition se lit -jin : furansujin, nihonjin.'),
+    w('子供', 'こども', 'kodomo', 'enfant'),
+    w('店員', 'てんいん', 'ten’in', 'vendeur, serveur, staff'),
+    w('男の人', 'おとこのひと', 'otoko no hito', 'homme', 'Plus poli que otoko seul.'),
+    w('女の人', 'おんなのひと', 'onna no hito', 'femme'),
+    w('日本人', 'にほんじん', 'nihonjin', 'Japonais (personne)', 'Toi : furansujin. Pays + jin = nationalité.'),
+  ]),
+  scene('vocab-meteo', 'Météo et saisons', [
+    w('天気', 'てんき', 'tenki', 'temps, météo', '« Ii tenki desu ne ! » — il fait beau, hein ! Le small talk universel.'),
+    w('雨', 'あめ', 'ame', 'pluie', 'La saison des pluies (tsuyu) : juin-juillet.'),
+    w('晴れ', 'はれ', 'hare', 'beau temps, ensoleillé'),
+    w('雪', 'ゆき', 'yuki', 'neige'),
+    w('風', 'かぜ', 'kaze', 'vent', 'Homophone de « rhume » (kaze o hikimashita — j’ai attrapé froid).'),
+    w('春', 'はる', 'haru', 'printemps', 'Saison des sakura — hanami = pique-nique sous les cerisiers.'),
+    w('夏', 'なつ', 'natsu', 'été', 'Chaud et humide, festivals (matsuri) et feux d’artifice.'),
+    w('秋', 'あき', 'aki', 'automne', 'Kōyō : les érables rouges, l’autre grande saison touristique.'),
+    w('冬', 'ふゆ', 'fuyu', 'hiver'),
+  ]),
+];
+
+export const VOCAB_CARDS: readonly PhraseCard[] = VOCAB_GROUPS.flatMap((g) => g.cards);
